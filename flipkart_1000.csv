@@ -1,0 +1,1001 @@
+review_id,product,rating,sentiment,review_text
+1,Samsung Galaxy M14,5,positive,Best value for money! The Samsung Galaxy M14 exceeded my expectations on Flipkart.
+2,HP Pavilion Laptop,5,positive,Awesome build quality and fast delivery. Highly recommend this HP Pavilion Laptop.
+3,Samsung Galaxy M14,3,neutral,"Okay experience with the Samsung Galaxy M14, delivery took longer than expected."
+4,Samsung Galaxy M14,4,positive,"Very good Samsung Galaxy M14 for the price, minor heating during heavy use."
+5,Realme Narzo 60,5,positive,"Amazing Realme Narzo 60, great battery life and super smooth performance."
+6,TP-Link WiFi Router,3,neutral,"Okay experience with the TP-Link WiFi Router, delivery took longer than expected."
+7,HP Pavilion Laptop,3,neutral,"Okay experience with the HP Pavilion Laptop, delivery took longer than expected."
+8,TP-Link WiFi Router,4,positive,Happy with the TP-Link WiFi Router. Sound and display quality are really nice.
+9,OnePlus Nord Buds,2,negative,"Disappointed with this OnePlus Nord Buds, quality does not match the description."
+10,boAt Rockerz 450,3,neutral,"Decent boAt Rockerz 450 for the budget, though battery backup could be better."
+11,OnePlus Nord Buds,5,positive,Best value for money! The OnePlus Nord Buds exceeded my expectations on Flipkart.
+12,Samsung Galaxy M14,5,positive,"Amazing Samsung Galaxy M14, great battery life and super smooth performance."
+13,Noise ColorFit Watch,2,negative,Not great. Facing connectivity and battery drain issues on the Noise ColorFit Watch.
+14,OnePlus Nord Buds,2,negative,Not great. Facing connectivity and battery drain issues on the OnePlus Nord Buds.
+15,Logitech Wireless Mouse,4,positive,Happy with the Logitech Wireless Mouse. Sound and display quality are really nice.
+16,Samsung Galaxy M14,4,positive,"Solid performance overall from the Samsung Galaxy M14, packaging was good too."
+17,Noise ColorFit Watch,4,positive,"Solid performance overall from the Noise ColorFit Watch, packaging was good too."
+18,Samsung Galaxy M14,5,positive,"Amazing Samsung Galaxy M14, great battery life and super smooth performance."
+19,OnePlus Nord Buds,1,negative,Worst OnePlus Nord Buds ever. Stopped working completely within two days.
+20,Samsung Galaxy M14,4,positive,Happy with the Samsung Galaxy M14. Sound and display quality are really nice.
+21,Noise ColorFit Watch,5,positive,Best value for money! The Noise ColorFit Watch exceeded my expectations on Flipkart.
+22,HP Pavilion Laptop,3,neutral,"Okay experience with the HP Pavilion Laptop, delivery took longer than expected."
+23,Samsung Galaxy M14,3,neutral,Average Samsung Galaxy M14. Works fine for daily tasks but nothing special.
+24,TP-Link WiFi Router,3,neutral,Average TP-Link WiFi Router. Works fine for daily tasks but nothing special.
+25,Logitech Wireless Mouse,4,positive,"Solid performance overall from the Logitech Wireless Mouse, packaging was good too."
+26,TP-Link WiFi Router,5,positive,Best value for money! The TP-Link WiFi Router exceeded my expectations on Flipkart.
+27,Realme Narzo 60,5,positive,"Amazing Realme Narzo 60, great battery life and super smooth performance."
+28,Noise ColorFit Watch,4,positive,"Very good Noise ColorFit Watch for the price, minor heating during heavy use."
+29,HP Pavilion Laptop,1,negative,Total waste of money. Do not buy this HP Pavilion Laptop.
+30,Noise ColorFit Watch,5,positive,Best value for money! The Noise ColorFit Watch exceeded my expectations on Flipkart.
+31,Dell 24-inch Monitor,2,negative,Not great. Facing connectivity and battery drain issues on the Dell 24-inch Monitor.
+32,Logitech Wireless Mouse,5,positive,"Amazing Logitech Wireless Mouse, great battery life and super smooth performance."
+33,HP Pavilion Laptop,3,neutral,"Okay experience with the HP Pavilion Laptop, delivery took longer than expected."
+34,OnePlus Nord Buds,3,neutral,"Decent OnePlus Nord Buds for the budget, though battery backup could be better."
+35,Dell 24-inch Monitor,4,positive,"Very good Dell 24-inch Monitor for the price, minor heating during heavy use."
+36,TP-Link WiFi Router,4,positive,"Very good TP-Link WiFi Router for the price, minor heating during heavy use."
+37,Samsung Galaxy M14,5,positive,"Amazing Samsung Galaxy M14, great battery life and super smooth performance."
+38,Dell 24-inch Monitor,4,positive,Happy with the Dell 24-inch Monitor. Sound and display quality are really nice.
+39,Dell 24-inch Monitor,4,positive,Happy with the Dell 24-inch Monitor. Sound and display quality are really nice.
+40,TP-Link WiFi Router,5,positive,Awesome build quality and fast delivery. Highly recommend this TP-Link WiFi Router.
+41,Realme Narzo 60,3,neutral,Average Realme Narzo 60. Works fine for daily tasks but nothing special.
+42,TP-Link WiFi Router,3,neutral,"Okay experience with the TP-Link WiFi Router, delivery took longer than expected."
+43,Noise ColorFit Watch,5,positive,Best value for money! The Noise ColorFit Watch exceeded my expectations on Flipkart.
+44,boAt Rockerz 450,4,positive,"Solid performance overall from the boAt Rockerz 450, packaging was good too."
+45,OnePlus Nord Buds,1,negative,Worst OnePlus Nord Buds ever. Stopped working completely within two days.
+46,TP-Link WiFi Router,1,negative,Total waste of money. Do not buy this TP-Link WiFi Router.
+47,OnePlus Nord Buds,2,negative,Not great. Facing connectivity and battery drain issues on the OnePlus Nord Buds.
+48,HP Pavilion Laptop,5,positive,"Amazing HP Pavilion Laptop, great battery life and super smooth performance."
+49,TP-Link WiFi Router,1,negative,Total waste of money. Do not buy this TP-Link WiFi Router.
+50,Realme Narzo 60,4,positive,Happy with the Realme Narzo 60. Sound and display quality are really nice.
+51,Realme Narzo 60,5,positive,Best value for money! The Realme Narzo 60 exceeded my expectations on Flipkart.
+52,OnePlus Nord Buds,5,positive,"Amazing OnePlus Nord Buds, great battery life and super smooth performance."
+53,Samsung Galaxy M14,5,positive,Best value for money! The Samsung Galaxy M14 exceeded my expectations on Flipkart.
+54,Samsung Galaxy M14,1,negative,Total waste of money. Do not buy this Samsung Galaxy M14.
+55,boAt Rockerz 450,5,positive,Best value for money! The boAt Rockerz 450 exceeded my expectations on Flipkart.
+56,TP-Link WiFi Router,5,positive,Awesome build quality and fast delivery. Highly recommend this TP-Link WiFi Router.
+57,Dell 24-inch Monitor,1,negative,Total waste of money. Do not buy this Dell 24-inch Monitor.
+58,HP Pavilion Laptop,3,neutral,"Decent HP Pavilion Laptop for the budget, though battery backup could be better."
+59,Noise ColorFit Watch,4,positive,"Solid performance overall from the Noise ColorFit Watch, packaging was good too."
+60,Logitech Wireless Mouse,5,positive,"Amazing Logitech Wireless Mouse, great battery life and super smooth performance."
+61,Samsung Galaxy M14,5,positive,Awesome build quality and fast delivery. Highly recommend this Samsung Galaxy M14.
+62,TP-Link WiFi Router,5,positive,"Amazing TP-Link WiFi Router, great battery life and super smooth performance."
+63,Realme Narzo 60,5,positive,Awesome build quality and fast delivery. Highly recommend this Realme Narzo 60.
+64,Realme Narzo 60,5,positive,"Amazing Realme Narzo 60, great battery life and super smooth performance."
+65,Noise ColorFit Watch,5,positive,"Amazing Noise ColorFit Watch, great battery life and super smooth performance."
+66,OnePlus Nord Buds,3,neutral,Average OnePlus Nord Buds. Works fine for daily tasks but nothing special.
+67,TP-Link WiFi Router,5,positive,Awesome build quality and fast delivery. Highly recommend this TP-Link WiFi Router.
+68,Logitech Wireless Mouse,5,positive,Best value for money! The Logitech Wireless Mouse exceeded my expectations on Flipkart.
+69,Dell 24-inch Monitor,5,positive,"Amazing Dell 24-inch Monitor, great battery life and super smooth performance."
+70,Dell 24-inch Monitor,4,positive,Happy with the Dell 24-inch Monitor. Sound and display quality are really nice.
+71,Logitech Wireless Mouse,2,negative,"Disappointed with this Logitech Wireless Mouse, quality does not match the description."
+72,Samsung Galaxy M14,5,positive,Awesome build quality and fast delivery. Highly recommend this Samsung Galaxy M14.
+73,Noise ColorFit Watch,2,negative,"Disappointed with this Noise ColorFit Watch, quality does not match the description."
+74,HP Pavilion Laptop,5,positive,Awesome build quality and fast delivery. Highly recommend this HP Pavilion Laptop.
+75,Logitech Wireless Mouse,5,positive,"Amazing Logitech Wireless Mouse, great battery life and super smooth performance."
+76,OnePlus Nord Buds,4,positive,"Very good OnePlus Nord Buds for the price, minor heating during heavy use."
+77,Logitech Wireless Mouse,2,negative,Not great. Facing connectivity and battery drain issues on the Logitech Wireless Mouse.
+78,Samsung Galaxy M14,5,positive,Awesome build quality and fast delivery. Highly recommend this Samsung Galaxy M14.
+79,Realme Narzo 60,1,negative,Worst Realme Narzo 60 ever. Stopped working completely within two days.
+80,boAt Rockerz 450,4,positive,Happy with the boAt Rockerz 450. Sound and display quality are really nice.
+81,HP Pavilion Laptop,2,negative,"Disappointed with this HP Pavilion Laptop, quality does not match the description."
+82,boAt Rockerz 450,4,positive,Happy with the boAt Rockerz 450. Sound and display quality are really nice.
+83,OnePlus Nord Buds,1,negative,"Terrible experience, received a defective OnePlus Nord Buds and return was slow."
+84,OnePlus Nord Buds,4,positive,"Solid performance overall from the OnePlus Nord Buds, packaging was good too."
+85,TP-Link WiFi Router,3,neutral,"Decent TP-Link WiFi Router for the budget, though battery backup could be better."
+86,boAt Rockerz 450,5,positive,"Amazing boAt Rockerz 450, great battery life and super smooth performance."
+87,Realme Narzo 60,4,positive,"Solid performance overall from the Realme Narzo 60, packaging was good too."
+88,Realme Narzo 60,3,neutral,Average Realme Narzo 60. Works fine for daily tasks but nothing special.
+89,Realme Narzo 60,4,positive,"Solid performance overall from the Realme Narzo 60, packaging was good too."
+90,TP-Link WiFi Router,5,positive,Awesome build quality and fast delivery. Highly recommend this TP-Link WiFi Router.
+91,Samsung Galaxy M14,2,negative,"Disappointed with this Samsung Galaxy M14, quality does not match the description."
+92,Samsung Galaxy M14,3,neutral,Average Samsung Galaxy M14. Works fine for daily tasks but nothing special.
+93,Dell 24-inch Monitor,5,positive,Awesome build quality and fast delivery. Highly recommend this Dell 24-inch Monitor.
+94,HP Pavilion Laptop,4,positive,"Very good HP Pavilion Laptop for the price, minor heating during heavy use."
+95,Samsung Galaxy M14,4,positive,"Solid performance overall from the Samsung Galaxy M14, packaging was good too."
+96,TP-Link WiFi Router,5,positive,Best value for money! The TP-Link WiFi Router exceeded my expectations on Flipkart.
+97,HP Pavilion Laptop,3,neutral,"Decent HP Pavilion Laptop for the budget, though battery backup could be better."
+98,HP Pavilion Laptop,5,positive,"Amazing HP Pavilion Laptop, great battery life and super smooth performance."
+99,OnePlus Nord Buds,4,positive,"Very good OnePlus Nord Buds for the price, minor heating during heavy use."
+100,Realme Narzo 60,4,positive,"Solid performance overall from the Realme Narzo 60, packaging was good too."
+101,Samsung Galaxy M14,5,positive,"Amazing Samsung Galaxy M14, great battery life and super smooth performance."
+102,TP-Link WiFi Router,5,positive,Best value for money! The TP-Link WiFi Router exceeded my expectations on Flipkart.
+103,Samsung Galaxy M14,2,negative,The Samsung Galaxy M14 started lagging after a week of normal usage.
+104,OnePlus Nord Buds,5,positive,Awesome build quality and fast delivery. Highly recommend this OnePlus Nord Buds.
+105,OnePlus Nord Buds,3,neutral,"Okay experience with the OnePlus Nord Buds, delivery took longer than expected."
+106,TP-Link WiFi Router,5,positive,Awesome build quality and fast delivery. Highly recommend this TP-Link WiFi Router.
+107,OnePlus Nord Buds,1,negative,Worst OnePlus Nord Buds ever. Stopped working completely within two days.
+108,boAt Rockerz 450,5,positive,"Amazing boAt Rockerz 450, great battery life and super smooth performance."
+109,TP-Link WiFi Router,5,positive,Best value for money! The TP-Link WiFi Router exceeded my expectations on Flipkart.
+110,HP Pavilion Laptop,3,neutral,Average HP Pavilion Laptop. Works fine for daily tasks but nothing special.
+111,OnePlus Nord Buds,4,positive,Happy with the OnePlus Nord Buds. Sound and display quality are really nice.
+112,Realme Narzo 60,5,positive,Best value for money! The Realme Narzo 60 exceeded my expectations on Flipkart.
+113,OnePlus Nord Buds,5,positive,Best value for money! The OnePlus Nord Buds exceeded my expectations on Flipkart.
+114,boAt Rockerz 450,3,neutral,"Decent boAt Rockerz 450 for the budget, though battery backup could be better."
+115,boAt Rockerz 450,3,neutral,"Okay experience with the boAt Rockerz 450, delivery took longer than expected."
+116,Dell 24-inch Monitor,4,positive,"Very good Dell 24-inch Monitor for the price, minor heating during heavy use."
+117,Samsung Galaxy M14,1,negative,Total waste of money. Do not buy this Samsung Galaxy M14.
+118,boAt Rockerz 450,4,positive,Happy with the boAt Rockerz 450. Sound and display quality are really nice.
+119,TP-Link WiFi Router,5,positive,"Amazing TP-Link WiFi Router, great battery life and super smooth performance."
+120,Realme Narzo 60,5,positive,"Amazing Realme Narzo 60, great battery life and super smooth performance."
+121,Noise ColorFit Watch,5,positive,"Amazing Noise ColorFit Watch, great battery life and super smooth performance."
+122,Samsung Galaxy M14,4,positive,"Solid performance overall from the Samsung Galaxy M14, packaging was good too."
+123,Dell 24-inch Monitor,1,negative,Total waste of money. Do not buy this Dell 24-inch Monitor.
+124,boAt Rockerz 450,1,negative,Worst boAt Rockerz 450 ever. Stopped working completely within two days.
+125,boAt Rockerz 450,1,negative,Worst boAt Rockerz 450 ever. Stopped working completely within two days.
+126,Dell 24-inch Monitor,5,positive,Awesome build quality and fast delivery. Highly recommend this Dell 24-inch Monitor.
+127,Noise ColorFit Watch,2,negative,The Noise ColorFit Watch started lagging after a week of normal usage.
+128,HP Pavilion Laptop,5,positive,Awesome build quality and fast delivery. Highly recommend this HP Pavilion Laptop.
+129,Samsung Galaxy M14,4,positive,"Very good Samsung Galaxy M14 for the price, minor heating during heavy use."
+130,Logitech Wireless Mouse,5,positive,Best value for money! The Logitech Wireless Mouse exceeded my expectations on Flipkart.
+131,Noise ColorFit Watch,5,positive,"Amazing Noise ColorFit Watch, great battery life and super smooth performance."
+132,HP Pavilion Laptop,5,positive,"Amazing HP Pavilion Laptop, great battery life and super smooth performance."
+133,Dell 24-inch Monitor,5,positive,"Amazing Dell 24-inch Monitor, great battery life and super smooth performance."
+134,OnePlus Nord Buds,4,positive,"Solid performance overall from the OnePlus Nord Buds, packaging was good too."
+135,Dell 24-inch Monitor,3,neutral,"Okay experience with the Dell 24-inch Monitor, delivery took longer than expected."
+136,Noise ColorFit Watch,1,negative,Worst Noise ColorFit Watch ever. Stopped working completely within two days.
+137,OnePlus Nord Buds,5,positive,Best value for money! The OnePlus Nord Buds exceeded my expectations on Flipkart.
+138,Realme Narzo 60,5,positive,Best value for money! The Realme Narzo 60 exceeded my expectations on Flipkart.
+139,Noise ColorFit Watch,3,neutral,"Decent Noise ColorFit Watch for the budget, though battery backup could be better."
+140,Dell 24-inch Monitor,3,neutral,"Okay experience with the Dell 24-inch Monitor, delivery took longer than expected."
+141,Samsung Galaxy M14,4,positive,"Solid performance overall from the Samsung Galaxy M14, packaging was good too."
+142,HP Pavilion Laptop,5,positive,Awesome build quality and fast delivery. Highly recommend this HP Pavilion Laptop.
+143,Dell 24-inch Monitor,5,positive,Awesome build quality and fast delivery. Highly recommend this Dell 24-inch Monitor.
+144,HP Pavilion Laptop,4,positive,"Very good HP Pavilion Laptop for the price, minor heating during heavy use."
+145,Noise ColorFit Watch,3,neutral,"Okay experience with the Noise ColorFit Watch, delivery took longer than expected."
+146,Samsung Galaxy M14,3,neutral,"Decent Samsung Galaxy M14 for the budget, though battery backup could be better."
+147,TP-Link WiFi Router,5,positive,Best value for money! The TP-Link WiFi Router exceeded my expectations on Flipkart.
+148,Noise ColorFit Watch,4,positive,Happy with the Noise ColorFit Watch. Sound and display quality are really nice.
+149,TP-Link WiFi Router,5,positive,Best value for money! The TP-Link WiFi Router exceeded my expectations on Flipkart.
+150,Dell 24-inch Monitor,3,neutral,Average Dell 24-inch Monitor. Works fine for daily tasks but nothing special.
+151,OnePlus Nord Buds,4,positive,"Very good OnePlus Nord Buds for the price, minor heating during heavy use."
+152,OnePlus Nord Buds,5,positive,Best value for money! The OnePlus Nord Buds exceeded my expectations on Flipkart.
+153,Noise ColorFit Watch,4,positive,Happy with the Noise ColorFit Watch. Sound and display quality are really nice.
+154,HP Pavilion Laptop,4,positive,"Solid performance overall from the HP Pavilion Laptop, packaging was good too."
+155,boAt Rockerz 450,3,neutral,"Decent boAt Rockerz 450 for the budget, though battery backup could be better."
+156,TP-Link WiFi Router,3,neutral,"Okay experience with the TP-Link WiFi Router, delivery took longer than expected."
+157,Noise ColorFit Watch,5,positive,"Amazing Noise ColorFit Watch, great battery life and super smooth performance."
+158,OnePlus Nord Buds,5,positive,"Amazing OnePlus Nord Buds, great battery life and super smooth performance."
+159,boAt Rockerz 450,5,positive,"Amazing boAt Rockerz 450, great battery life and super smooth performance."
+160,Logitech Wireless Mouse,3,neutral,Average Logitech Wireless Mouse. Works fine for daily tasks but nothing special.
+161,Logitech Wireless Mouse,4,positive,"Solid performance overall from the Logitech Wireless Mouse, packaging was good too."
+162,HP Pavilion Laptop,3,neutral,"Decent HP Pavilion Laptop for the budget, though battery backup could be better."
+163,Logitech Wireless Mouse,4,positive,"Very good Logitech Wireless Mouse for the price, minor heating during heavy use."
+164,Realme Narzo 60,2,negative,"Disappointed with this Realme Narzo 60, quality does not match the description."
+165,Dell 24-inch Monitor,5,positive,Awesome build quality and fast delivery. Highly recommend this Dell 24-inch Monitor.
+166,TP-Link WiFi Router,4,positive,"Solid performance overall from the TP-Link WiFi Router, packaging was good too."
+167,HP Pavilion Laptop,1,negative,Worst HP Pavilion Laptop ever. Stopped working completely within two days.
+168,Logitech Wireless Mouse,5,positive,Best value for money! The Logitech Wireless Mouse exceeded my expectations on Flipkart.
+169,TP-Link WiFi Router,1,negative,Total waste of money. Do not buy this TP-Link WiFi Router.
+170,Noise ColorFit Watch,1,negative,"Terrible experience, received a defective Noise ColorFit Watch and return was slow."
+171,TP-Link WiFi Router,4,positive,"Solid performance overall from the TP-Link WiFi Router, packaging was good too."
+172,Logitech Wireless Mouse,2,negative,Not great. Facing connectivity and battery drain issues on the Logitech Wireless Mouse.
+173,Logitech Wireless Mouse,4,positive,"Very good Logitech Wireless Mouse for the price, minor heating during heavy use."
+174,OnePlus Nord Buds,3,neutral,"Okay experience with the OnePlus Nord Buds, delivery took longer than expected."
+175,Logitech Wireless Mouse,3,neutral,"Decent Logitech Wireless Mouse for the budget, though battery backup could be better."
+176,Logitech Wireless Mouse,5,positive,Best value for money! The Logitech Wireless Mouse exceeded my expectations on Flipkart.
+177,HP Pavilion Laptop,5,positive,Best value for money! The HP Pavilion Laptop exceeded my expectations on Flipkart.
+178,TP-Link WiFi Router,5,positive,"Amazing TP-Link WiFi Router, great battery life and super smooth performance."
+179,HP Pavilion Laptop,4,positive,"Very good HP Pavilion Laptop for the price, minor heating during heavy use."
+180,HP Pavilion Laptop,5,positive,Best value for money! The HP Pavilion Laptop exceeded my expectations on Flipkart.
+181,Noise ColorFit Watch,4,positive,Happy with the Noise ColorFit Watch. Sound and display quality are really nice.
+182,Realme Narzo 60,5,positive,Best value for money! The Realme Narzo 60 exceeded my expectations on Flipkart.
+183,Dell 24-inch Monitor,1,negative,Total waste of money. Do not buy this Dell 24-inch Monitor.
+184,Realme Narzo 60,2,negative,Not great. Facing connectivity and battery drain issues on the Realme Narzo 60.
+185,Dell 24-inch Monitor,4,positive,Happy with the Dell 24-inch Monitor. Sound and display quality are really nice.
+186,OnePlus Nord Buds,3,neutral,"Decent OnePlus Nord Buds for the budget, though battery backup could be better."
+187,TP-Link WiFi Router,3,neutral,"Okay experience with the TP-Link WiFi Router, delivery took longer than expected."
+188,HP Pavilion Laptop,4,positive,Happy with the HP Pavilion Laptop. Sound and display quality are really nice.
+189,Dell 24-inch Monitor,4,positive,Happy with the Dell 24-inch Monitor. Sound and display quality are really nice.
+190,Noise ColorFit Watch,3,neutral,"Decent Noise ColorFit Watch for the budget, though battery backup could be better."
+191,boAt Rockerz 450,2,negative,"Disappointed with this boAt Rockerz 450, quality does not match the description."
+192,TP-Link WiFi Router,5,positive,Best value for money! The TP-Link WiFi Router exceeded my expectations on Flipkart.
+193,Realme Narzo 60,5,positive,Best value for money! The Realme Narzo 60 exceeded my expectations on Flipkart.
+194,boAt Rockerz 450,2,negative,"Disappointed with this boAt Rockerz 450, quality does not match the description."
+195,Realme Narzo 60,5,positive,Best value for money! The Realme Narzo 60 exceeded my expectations on Flipkart.
+196,HP Pavilion Laptop,4,positive,Happy with the HP Pavilion Laptop. Sound and display quality are really nice.
+197,Dell 24-inch Monitor,5,positive,Best value for money! The Dell 24-inch Monitor exceeded my expectations on Flipkart.
+198,OnePlus Nord Buds,2,negative,The OnePlus Nord Buds started lagging after a week of normal usage.
+199,Realme Narzo 60,3,neutral,Average Realme Narzo 60. Works fine for daily tasks but nothing special.
+200,Noise ColorFit Watch,5,positive,"Amazing Noise ColorFit Watch, great battery life and super smooth performance."
+201,Realme Narzo 60,3,neutral,Average Realme Narzo 60. Works fine for daily tasks but nothing special.
+202,HP Pavilion Laptop,2,negative,Not great. Facing connectivity and battery drain issues on the HP Pavilion Laptop.
+203,boAt Rockerz 450,5,positive,Best value for money! The boAt Rockerz 450 exceeded my expectations on Flipkart.
+204,Samsung Galaxy M14,4,positive,"Very good Samsung Galaxy M14 for the price, minor heating during heavy use."
+205,Logitech Wireless Mouse,3,neutral,"Decent Logitech Wireless Mouse for the budget, though battery backup could be better."
+206,boAt Rockerz 450,3,neutral,"Okay experience with the boAt Rockerz 450, delivery took longer than expected."
+207,Samsung Galaxy M14,3,neutral,Average Samsung Galaxy M14. Works fine for daily tasks but nothing special.
+208,OnePlus Nord Buds,5,positive,"Amazing OnePlus Nord Buds, great battery life and super smooth performance."
+209,OnePlus Nord Buds,4,positive,Happy with the OnePlus Nord Buds. Sound and display quality are really nice.
+210,Dell 24-inch Monitor,1,negative,Worst Dell 24-inch Monitor ever. Stopped working completely within two days.
+211,Samsung Galaxy M14,4,positive,"Solid performance overall from the Samsung Galaxy M14, packaging was good too."
+212,HP Pavilion Laptop,5,positive,Best value for money! The HP Pavilion Laptop exceeded my expectations on Flipkart.
+213,Samsung Galaxy M14,2,negative,Not great. Facing connectivity and battery drain issues on the Samsung Galaxy M14.
+214,Realme Narzo 60,5,positive,Best value for money! The Realme Narzo 60 exceeded my expectations on Flipkart.
+215,Noise ColorFit Watch,5,positive,Awesome build quality and fast delivery. Highly recommend this Noise ColorFit Watch.
+216,Noise ColorFit Watch,5,positive,Best value for money! The Noise ColorFit Watch exceeded my expectations on Flipkart.
+217,Logitech Wireless Mouse,5,positive,Best value for money! The Logitech Wireless Mouse exceeded my expectations on Flipkart.
+218,Logitech Wireless Mouse,3,neutral,"Decent Logitech Wireless Mouse for the budget, though battery backup could be better."
+219,boAt Rockerz 450,3,neutral,"Okay experience with the boAt Rockerz 450, delivery took longer than expected."
+220,OnePlus Nord Buds,3,neutral,"Okay experience with the OnePlus Nord Buds, delivery took longer than expected."
+221,Logitech Wireless Mouse,4,positive,"Solid performance overall from the Logitech Wireless Mouse, packaging was good too."
+222,OnePlus Nord Buds,5,positive,"Amazing OnePlus Nord Buds, great battery life and super smooth performance."
+223,Samsung Galaxy M14,5,positive,Best value for money! The Samsung Galaxy M14 exceeded my expectations on Flipkart.
+224,HP Pavilion Laptop,3,neutral,"Okay experience with the HP Pavilion Laptop, delivery took longer than expected."
+225,Dell 24-inch Monitor,5,positive,Best value for money! The Dell 24-inch Monitor exceeded my expectations on Flipkart.
+226,Noise ColorFit Watch,5,positive,"Amazing Noise ColorFit Watch, great battery life and super smooth performance."
+227,Noise ColorFit Watch,2,negative,The Noise ColorFit Watch started lagging after a week of normal usage.
+228,OnePlus Nord Buds,2,negative,Not great. Facing connectivity and battery drain issues on the OnePlus Nord Buds.
+229,OnePlus Nord Buds,4,positive,"Solid performance overall from the OnePlus Nord Buds, packaging was good too."
+230,HP Pavilion Laptop,5,positive,Awesome build quality and fast delivery. Highly recommend this HP Pavilion Laptop.
+231,Dell 24-inch Monitor,4,positive,"Very good Dell 24-inch Monitor for the price, minor heating during heavy use."
+232,Logitech Wireless Mouse,3,neutral,"Decent Logitech Wireless Mouse for the budget, though battery backup could be better."
+233,Logitech Wireless Mouse,2,negative,"Disappointed with this Logitech Wireless Mouse, quality does not match the description."
+234,OnePlus Nord Buds,5,positive,Awesome build quality and fast delivery. Highly recommend this OnePlus Nord Buds.
+235,HP Pavilion Laptop,5,positive,Awesome build quality and fast delivery. Highly recommend this HP Pavilion Laptop.
+236,Noise ColorFit Watch,4,positive,"Solid performance overall from the Noise ColorFit Watch, packaging was good too."
+237,Noise ColorFit Watch,4,positive,"Solid performance overall from the Noise ColorFit Watch, packaging was good too."
+238,TP-Link WiFi Router,5,positive,Awesome build quality and fast delivery. Highly recommend this TP-Link WiFi Router.
+239,Logitech Wireless Mouse,5,positive,Best value for money! The Logitech Wireless Mouse exceeded my expectations on Flipkart.
+240,HP Pavilion Laptop,5,positive,"Amazing HP Pavilion Laptop, great battery life and super smooth performance."
+241,Noise ColorFit Watch,5,positive,Awesome build quality and fast delivery. Highly recommend this Noise ColorFit Watch.
+242,boAt Rockerz 450,5,positive,Awesome build quality and fast delivery. Highly recommend this boAt Rockerz 450.
+243,Logitech Wireless Mouse,5,positive,Awesome build quality and fast delivery. Highly recommend this Logitech Wireless Mouse.
+244,TP-Link WiFi Router,4,positive,"Very good TP-Link WiFi Router for the price, minor heating during heavy use."
+245,HP Pavilion Laptop,5,positive,Best value for money! The HP Pavilion Laptop exceeded my expectations on Flipkart.
+246,boAt Rockerz 450,5,positive,Awesome build quality and fast delivery. Highly recommend this boAt Rockerz 450.
+247,TP-Link WiFi Router,5,positive,"Amazing TP-Link WiFi Router, great battery life and super smooth performance."
+248,Realme Narzo 60,4,positive,"Solid performance overall from the Realme Narzo 60, packaging was good too."
+249,boAt Rockerz 450,3,neutral,"Decent boAt Rockerz 450 for the budget, though battery backup could be better."
+250,Samsung Galaxy M14,2,negative,Not great. Facing connectivity and battery drain issues on the Samsung Galaxy M14.
+251,OnePlus Nord Buds,4,positive,Happy with the OnePlus Nord Buds. Sound and display quality are really nice.
+252,Noise ColorFit Watch,5,positive,"Amazing Noise ColorFit Watch, great battery life and super smooth performance."
+253,OnePlus Nord Buds,1,negative,"Terrible experience, received a defective OnePlus Nord Buds and return was slow."
+254,Samsung Galaxy M14,2,negative,The Samsung Galaxy M14 started lagging after a week of normal usage.
+255,Logitech Wireless Mouse,5,positive,Awesome build quality and fast delivery. Highly recommend this Logitech Wireless Mouse.
+256,Realme Narzo 60,5,positive,Awesome build quality and fast delivery. Highly recommend this Realme Narzo 60.
+257,OnePlus Nord Buds,5,positive,"Amazing OnePlus Nord Buds, great battery life and super smooth performance."
+258,Samsung Galaxy M14,4,positive,Happy with the Samsung Galaxy M14. Sound and display quality are really nice.
+259,HP Pavilion Laptop,3,neutral,"Decent HP Pavilion Laptop for the budget, though battery backup could be better."
+260,Logitech Wireless Mouse,1,negative,"Terrible experience, received a defective Logitech Wireless Mouse and return was slow."
+261,Dell 24-inch Monitor,5,positive,Awesome build quality and fast delivery. Highly recommend this Dell 24-inch Monitor.
+262,Realme Narzo 60,3,neutral,"Okay experience with the Realme Narzo 60, delivery took longer than expected."
+263,Samsung Galaxy M14,1,negative,Worst Samsung Galaxy M14 ever. Stopped working completely within two days.
+264,HP Pavilion Laptop,5,positive,"Amazing HP Pavilion Laptop, great battery life and super smooth performance."
+265,boAt Rockerz 450,5,positive,Awesome build quality and fast delivery. Highly recommend this boAt Rockerz 450.
+266,Samsung Galaxy M14,5,positive,Best value for money! The Samsung Galaxy M14 exceeded my expectations on Flipkart.
+267,Logitech Wireless Mouse,3,neutral,"Decent Logitech Wireless Mouse for the budget, though battery backup could be better."
+268,OnePlus Nord Buds,5,positive,Best value for money! The OnePlus Nord Buds exceeded my expectations on Flipkart.
+269,OnePlus Nord Buds,3,neutral,"Decent OnePlus Nord Buds for the budget, though battery backup could be better."
+270,Samsung Galaxy M14,3,neutral,"Decent Samsung Galaxy M14 for the budget, though battery backup could be better."
+271,HP Pavilion Laptop,4,positive,"Solid performance overall from the HP Pavilion Laptop, packaging was good too."
+272,HP Pavilion Laptop,3,neutral,"Decent HP Pavilion Laptop for the budget, though battery backup could be better."
+273,boAt Rockerz 450,5,positive,"Amazing boAt Rockerz 450, great battery life and super smooth performance."
+274,OnePlus Nord Buds,4,positive,"Solid performance overall from the OnePlus Nord Buds, packaging was good too."
+275,OnePlus Nord Buds,4,positive,Happy with the OnePlus Nord Buds. Sound and display quality are really nice.
+276,OnePlus Nord Buds,3,neutral,"Decent OnePlus Nord Buds for the budget, though battery backup could be better."
+277,TP-Link WiFi Router,4,positive,Happy with the TP-Link WiFi Router. Sound and display quality are really nice.
+278,Samsung Galaxy M14,4,positive,Happy with the Samsung Galaxy M14. Sound and display quality are really nice.
+279,Noise ColorFit Watch,3,neutral,Average Noise ColorFit Watch. Works fine for daily tasks but nothing special.
+280,Samsung Galaxy M14,5,positive,Awesome build quality and fast delivery. Highly recommend this Samsung Galaxy M14.
+281,Realme Narzo 60,1,negative,Total waste of money. Do not buy this Realme Narzo 60.
+282,OnePlus Nord Buds,4,positive,"Very good OnePlus Nord Buds for the price, minor heating during heavy use."
+283,Logitech Wireless Mouse,4,positive,Happy with the Logitech Wireless Mouse. Sound and display quality are really nice.
+284,OnePlus Nord Buds,5,positive,Awesome build quality and fast delivery. Highly recommend this OnePlus Nord Buds.
+285,Dell 24-inch Monitor,3,neutral,"Decent Dell 24-inch Monitor for the budget, though battery backup could be better."
+286,Samsung Galaxy M14,4,positive,Happy with the Samsung Galaxy M14. Sound and display quality are really nice.
+287,Noise ColorFit Watch,5,positive,"Amazing Noise ColorFit Watch, great battery life and super smooth performance."
+288,boAt Rockerz 450,5,positive,Awesome build quality and fast delivery. Highly recommend this boAt Rockerz 450.
+289,Logitech Wireless Mouse,5,positive,Best value for money! The Logitech Wireless Mouse exceeded my expectations on Flipkart.
+290,TP-Link WiFi Router,5,positive,"Amazing TP-Link WiFi Router, great battery life and super smooth performance."
+291,Noise ColorFit Watch,5,positive,"Amazing Noise ColorFit Watch, great battery life and super smooth performance."
+292,Dell 24-inch Monitor,2,negative,"Disappointed with this Dell 24-inch Monitor, quality does not match the description."
+293,TP-Link WiFi Router,4,positive,"Very good TP-Link WiFi Router for the price, minor heating during heavy use."
+294,HP Pavilion Laptop,4,positive,"Solid performance overall from the HP Pavilion Laptop, packaging was good too."
+295,Logitech Wireless Mouse,3,neutral,Average Logitech Wireless Mouse. Works fine for daily tasks but nothing special.
+296,HP Pavilion Laptop,5,positive,"Amazing HP Pavilion Laptop, great battery life and super smooth performance."
+297,OnePlus Nord Buds,4,positive,"Solid performance overall from the OnePlus Nord Buds, packaging was good too."
+298,Logitech Wireless Mouse,5,positive,Awesome build quality and fast delivery. Highly recommend this Logitech Wireless Mouse.
+299,HP Pavilion Laptop,3,neutral,"Decent HP Pavilion Laptop for the budget, though battery backup could be better."
+300,TP-Link WiFi Router,5,positive,Best value for money! The TP-Link WiFi Router exceeded my expectations on Flipkart.
+301,Samsung Galaxy M14,5,positive,"Amazing Samsung Galaxy M14, great battery life and super smooth performance."
+302,Logitech Wireless Mouse,1,negative,Total waste of money. Do not buy this Logitech Wireless Mouse.
+303,boAt Rockerz 450,4,positive,"Solid performance overall from the boAt Rockerz 450, packaging was good too."
+304,OnePlus Nord Buds,4,positive,Happy with the OnePlus Nord Buds. Sound and display quality are really nice.
+305,Dell 24-inch Monitor,2,negative,The Dell 24-inch Monitor started lagging after a week of normal usage.
+306,HP Pavilion Laptop,4,positive,"Very good HP Pavilion Laptop for the price, minor heating during heavy use."
+307,Dell 24-inch Monitor,5,positive,Awesome build quality and fast delivery. Highly recommend this Dell 24-inch Monitor.
+308,TP-Link WiFi Router,3,neutral,Average TP-Link WiFi Router. Works fine for daily tasks but nothing special.
+309,Samsung Galaxy M14,5,positive,Best value for money! The Samsung Galaxy M14 exceeded my expectations on Flipkart.
+310,Noise ColorFit Watch,1,negative,Total waste of money. Do not buy this Noise ColorFit Watch.
+311,OnePlus Nord Buds,2,negative,The OnePlus Nord Buds started lagging after a week of normal usage.
+312,OnePlus Nord Buds,2,negative,Not great. Facing connectivity and battery drain issues on the OnePlus Nord Buds.
+313,Logitech Wireless Mouse,2,negative,The Logitech Wireless Mouse started lagging after a week of normal usage.
+314,TP-Link WiFi Router,4,positive,Happy with the TP-Link WiFi Router. Sound and display quality are really nice.
+315,TP-Link WiFi Router,3,neutral,"Decent TP-Link WiFi Router for the budget, though battery backup could be better."
+316,Logitech Wireless Mouse,1,negative,Worst Logitech Wireless Mouse ever. Stopped working completely within two days.
+317,HP Pavilion Laptop,4,positive,"Very good HP Pavilion Laptop for the price, minor heating during heavy use."
+318,Dell 24-inch Monitor,5,positive,Awesome build quality and fast delivery. Highly recommend this Dell 24-inch Monitor.
+319,Logitech Wireless Mouse,3,neutral,"Decent Logitech Wireless Mouse for the budget, though battery backup could be better."
+320,Dell 24-inch Monitor,1,negative,Total waste of money. Do not buy this Dell 24-inch Monitor.
+321,boAt Rockerz 450,4,positive,"Very good boAt Rockerz 450 for the price, minor heating during heavy use."
+322,boAt Rockerz 450,4,positive,"Solid performance overall from the boAt Rockerz 450, packaging was good too."
+323,Noise ColorFit Watch,2,negative,The Noise ColorFit Watch started lagging after a week of normal usage.
+324,Samsung Galaxy M14,4,positive,Happy with the Samsung Galaxy M14. Sound and display quality are really nice.
+325,Realme Narzo 60,3,neutral,"Decent Realme Narzo 60 for the budget, though battery backup could be better."
+326,boAt Rockerz 450,5,positive,Best value for money! The boAt Rockerz 450 exceeded my expectations on Flipkart.
+327,Noise ColorFit Watch,3,neutral,"Decent Noise ColorFit Watch for the budget, though battery backup could be better."
+328,Samsung Galaxy M14,2,negative,Not great. Facing connectivity and battery drain issues on the Samsung Galaxy M14.
+329,TP-Link WiFi Router,4,positive,Happy with the TP-Link WiFi Router. Sound and display quality are really nice.
+330,Logitech Wireless Mouse,2,negative,"Disappointed with this Logitech Wireless Mouse, quality does not match the description."
+331,Samsung Galaxy M14,5,positive,Awesome build quality and fast delivery. Highly recommend this Samsung Galaxy M14.
+332,OnePlus Nord Buds,1,negative,Total waste of money. Do not buy this OnePlus Nord Buds.
+333,Samsung Galaxy M14,4,positive,"Very good Samsung Galaxy M14 for the price, minor heating during heavy use."
+334,Samsung Galaxy M14,4,positive,"Solid performance overall from the Samsung Galaxy M14, packaging was good too."
+335,OnePlus Nord Buds,1,negative,Worst OnePlus Nord Buds ever. Stopped working completely within two days.
+336,Noise ColorFit Watch,2,negative,The Noise ColorFit Watch started lagging after a week of normal usage.
+337,Noise ColorFit Watch,4,positive,"Very good Noise ColorFit Watch for the price, minor heating during heavy use."
+338,HP Pavilion Laptop,4,positive,"Solid performance overall from the HP Pavilion Laptop, packaging was good too."
+339,boAt Rockerz 450,5,positive,"Amazing boAt Rockerz 450, great battery life and super smooth performance."
+340,Dell 24-inch Monitor,3,neutral,Average Dell 24-inch Monitor. Works fine for daily tasks but nothing special.
+341,Logitech Wireless Mouse,1,negative,Worst Logitech Wireless Mouse ever. Stopped working completely within two days.
+342,HP Pavilion Laptop,4,positive,Happy with the HP Pavilion Laptop. Sound and display quality are really nice.
+343,Logitech Wireless Mouse,5,positive,"Amazing Logitech Wireless Mouse, great battery life and super smooth performance."
+344,Logitech Wireless Mouse,1,negative,Total waste of money. Do not buy this Logitech Wireless Mouse.
+345,TP-Link WiFi Router,5,positive,Best value for money! The TP-Link WiFi Router exceeded my expectations on Flipkart.
+346,Noise ColorFit Watch,1,negative,"Terrible experience, received a defective Noise ColorFit Watch and return was slow."
+347,Dell 24-inch Monitor,3,neutral,"Decent Dell 24-inch Monitor for the budget, though battery backup could be better."
+348,OnePlus Nord Buds,5,positive,Best value for money! The OnePlus Nord Buds exceeded my expectations on Flipkart.
+349,Logitech Wireless Mouse,5,positive,Best value for money! The Logitech Wireless Mouse exceeded my expectations on Flipkart.
+350,Noise ColorFit Watch,4,positive,"Solid performance overall from the Noise ColorFit Watch, packaging was good too."
+351,OnePlus Nord Buds,5,positive,Awesome build quality and fast delivery. Highly recommend this OnePlus Nord Buds.
+352,Dell 24-inch Monitor,5,positive,Awesome build quality and fast delivery. Highly recommend this Dell 24-inch Monitor.
+353,Realme Narzo 60,1,negative,Total waste of money. Do not buy this Realme Narzo 60.
+354,Logitech Wireless Mouse,2,negative,The Logitech Wireless Mouse started lagging after a week of normal usage.
+355,HP Pavilion Laptop,3,neutral,"Decent HP Pavilion Laptop for the budget, though battery backup could be better."
+356,HP Pavilion Laptop,3,neutral,"Okay experience with the HP Pavilion Laptop, delivery took longer than expected."
+357,OnePlus Nord Buds,3,neutral,"Okay experience with the OnePlus Nord Buds, delivery took longer than expected."
+358,boAt Rockerz 450,3,neutral,"Okay experience with the boAt Rockerz 450, delivery took longer than expected."
+359,Realme Narzo 60,5,positive,Best value for money! The Realme Narzo 60 exceeded my expectations on Flipkart.
+360,Realme Narzo 60,4,positive,"Solid performance overall from the Realme Narzo 60, packaging was good too."
+361,boAt Rockerz 450,5,positive,Best value for money! The boAt Rockerz 450 exceeded my expectations on Flipkart.
+362,Noise ColorFit Watch,3,neutral,Average Noise ColorFit Watch. Works fine for daily tasks but nothing special.
+363,HP Pavilion Laptop,5,positive,Awesome build quality and fast delivery. Highly recommend this HP Pavilion Laptop.
+364,Noise ColorFit Watch,4,positive,Happy with the Noise ColorFit Watch. Sound and display quality are really nice.
+365,boAt Rockerz 450,5,positive,Best value for money! The boAt Rockerz 450 exceeded my expectations on Flipkart.
+366,OnePlus Nord Buds,3,neutral,"Decent OnePlus Nord Buds for the budget, though battery backup could be better."
+367,Samsung Galaxy M14,4,positive,"Very good Samsung Galaxy M14 for the price, minor heating during heavy use."
+368,boAt Rockerz 450,3,neutral,Average boAt Rockerz 450. Works fine for daily tasks but nothing special.
+369,Dell 24-inch Monitor,1,negative,Total waste of money. Do not buy this Dell 24-inch Monitor.
+370,Noise ColorFit Watch,5,positive,Best value for money! The Noise ColorFit Watch exceeded my expectations on Flipkart.
+371,Realme Narzo 60,5,positive,"Amazing Realme Narzo 60, great battery life and super smooth performance."
+372,Logitech Wireless Mouse,4,positive,"Solid performance overall from the Logitech Wireless Mouse, packaging was good too."
+373,OnePlus Nord Buds,4,positive,"Solid performance overall from the OnePlus Nord Buds, packaging was good too."
+374,Noise ColorFit Watch,5,positive,"Amazing Noise ColorFit Watch, great battery life and super smooth performance."
+375,Logitech Wireless Mouse,5,positive,Awesome build quality and fast delivery. Highly recommend this Logitech Wireless Mouse.
+376,Noise ColorFit Watch,1,negative,Worst Noise ColorFit Watch ever. Stopped working completely within two days.
+377,Samsung Galaxy M14,3,neutral,"Decent Samsung Galaxy M14 for the budget, though battery backup could be better."
+378,OnePlus Nord Buds,3,neutral,Average OnePlus Nord Buds. Works fine for daily tasks but nothing special.
+379,boAt Rockerz 450,5,positive,"Amazing boAt Rockerz 450, great battery life and super smooth performance."
+380,OnePlus Nord Buds,1,negative,Worst OnePlus Nord Buds ever. Stopped working completely within two days.
+381,Samsung Galaxy M14,5,positive,Awesome build quality and fast delivery. Highly recommend this Samsung Galaxy M14.
+382,boAt Rockerz 450,4,positive,Happy with the boAt Rockerz 450. Sound and display quality are really nice.
+383,TP-Link WiFi Router,4,positive,"Solid performance overall from the TP-Link WiFi Router, packaging was good too."
+384,boAt Rockerz 450,2,negative,Not great. Facing connectivity and battery drain issues on the boAt Rockerz 450.
+385,Samsung Galaxy M14,2,negative,Not great. Facing connectivity and battery drain issues on the Samsung Galaxy M14.
+386,Dell 24-inch Monitor,1,negative,"Terrible experience, received a defective Dell 24-inch Monitor and return was slow."
+387,Realme Narzo 60,3,neutral,Average Realme Narzo 60. Works fine for daily tasks but nothing special.
+388,Logitech Wireless Mouse,4,positive,"Very good Logitech Wireless Mouse for the price, minor heating during heavy use."
+389,Noise ColorFit Watch,5,positive,Awesome build quality and fast delivery. Highly recommend this Noise ColorFit Watch.
+390,Noise ColorFit Watch,4,positive,"Solid performance overall from the Noise ColorFit Watch, packaging was good too."
+391,Noise ColorFit Watch,5,positive,Best value for money! The Noise ColorFit Watch exceeded my expectations on Flipkart.
+392,HP Pavilion Laptop,1,negative,"Terrible experience, received a defective HP Pavilion Laptop and return was slow."
+393,Samsung Galaxy M14,3,neutral,"Okay experience with the Samsung Galaxy M14, delivery took longer than expected."
+394,Realme Narzo 60,5,positive,Best value for money! The Realme Narzo 60 exceeded my expectations on Flipkart.
+395,HP Pavilion Laptop,1,negative,Total waste of money. Do not buy this HP Pavilion Laptop.
+396,HP Pavilion Laptop,5,positive,Awesome build quality and fast delivery. Highly recommend this HP Pavilion Laptop.
+397,HP Pavilion Laptop,4,positive,"Very good HP Pavilion Laptop for the price, minor heating during heavy use."
+398,Noise ColorFit Watch,3,neutral,"Okay experience with the Noise ColorFit Watch, delivery took longer than expected."
+399,Realme Narzo 60,5,positive,"Amazing Realme Narzo 60, great battery life and super smooth performance."
+400,boAt Rockerz 450,4,positive,"Very good boAt Rockerz 450 for the price, minor heating during heavy use."
+401,Samsung Galaxy M14,3,neutral,Average Samsung Galaxy M14. Works fine for daily tasks but nothing special.
+402,boAt Rockerz 450,5,positive,"Amazing boAt Rockerz 450, great battery life and super smooth performance."
+403,Noise ColorFit Watch,5,positive,Best value for money! The Noise ColorFit Watch exceeded my expectations on Flipkart.
+404,Realme Narzo 60,5,positive,Best value for money! The Realme Narzo 60 exceeded my expectations on Flipkart.
+405,TP-Link WiFi Router,5,positive,"Amazing TP-Link WiFi Router, great battery life and super smooth performance."
+406,Logitech Wireless Mouse,4,positive,Happy with the Logitech Wireless Mouse. Sound and display quality are really nice.
+407,TP-Link WiFi Router,4,positive,Happy with the TP-Link WiFi Router. Sound and display quality are really nice.
+408,TP-Link WiFi Router,5,positive,Awesome build quality and fast delivery. Highly recommend this TP-Link WiFi Router.
+409,Realme Narzo 60,3,neutral,"Okay experience with the Realme Narzo 60, delivery took longer than expected."
+410,TP-Link WiFi Router,5,positive,Awesome build quality and fast delivery. Highly recommend this TP-Link WiFi Router.
+411,Realme Narzo 60,5,positive,Best value for money! The Realme Narzo 60 exceeded my expectations on Flipkart.
+412,Dell 24-inch Monitor,4,positive,"Very good Dell 24-inch Monitor for the price, minor heating during heavy use."
+413,Logitech Wireless Mouse,3,neutral,"Decent Logitech Wireless Mouse for the budget, though battery backup could be better."
+414,Samsung Galaxy M14,2,negative,The Samsung Galaxy M14 started lagging after a week of normal usage.
+415,boAt Rockerz 450,5,positive,Best value for money! The boAt Rockerz 450 exceeded my expectations on Flipkart.
+416,TP-Link WiFi Router,3,neutral,"Decent TP-Link WiFi Router for the budget, though battery backup could be better."
+417,TP-Link WiFi Router,5,positive,Awesome build quality and fast delivery. Highly recommend this TP-Link WiFi Router.
+418,Dell 24-inch Monitor,5,positive,Awesome build quality and fast delivery. Highly recommend this Dell 24-inch Monitor.
+419,Samsung Galaxy M14,2,negative,Not great. Facing connectivity and battery drain issues on the Samsung Galaxy M14.
+420,TP-Link WiFi Router,3,neutral,Average TP-Link WiFi Router. Works fine for daily tasks but nothing special.
+421,Dell 24-inch Monitor,4,positive,"Very good Dell 24-inch Monitor for the price, minor heating during heavy use."
+422,Dell 24-inch Monitor,5,positive,Best value for money! The Dell 24-inch Monitor exceeded my expectations on Flipkart.
+423,Dell 24-inch Monitor,4,positive,"Very good Dell 24-inch Monitor for the price, minor heating during heavy use."
+424,Noise ColorFit Watch,4,positive,"Solid performance overall from the Noise ColorFit Watch, packaging was good too."
+425,OnePlus Nord Buds,4,positive,"Very good OnePlus Nord Buds for the price, minor heating during heavy use."
+426,Logitech Wireless Mouse,5,positive,"Amazing Logitech Wireless Mouse, great battery life and super smooth performance."
+427,Samsung Galaxy M14,4,positive,"Solid performance overall from the Samsung Galaxy M14, packaging was good too."
+428,Noise ColorFit Watch,2,negative,Not great. Facing connectivity and battery drain issues on the Noise ColorFit Watch.
+429,Realme Narzo 60,4,positive,"Solid performance overall from the Realme Narzo 60, packaging was good too."
+430,TP-Link WiFi Router,5,positive,"Amazing TP-Link WiFi Router, great battery life and super smooth performance."
+431,Dell 24-inch Monitor,4,positive,"Solid performance overall from the Dell 24-inch Monitor, packaging was good too."
+432,Dell 24-inch Monitor,2,negative,Not great. Facing connectivity and battery drain issues on the Dell 24-inch Monitor.
+433,Realme Narzo 60,1,negative,Total waste of money. Do not buy this Realme Narzo 60.
+434,OnePlus Nord Buds,4,positive,"Solid performance overall from the OnePlus Nord Buds, packaging was good too."
+435,TP-Link WiFi Router,5,positive,Awesome build quality and fast delivery. Highly recommend this TP-Link WiFi Router.
+436,Logitech Wireless Mouse,5,positive,"Amazing Logitech Wireless Mouse, great battery life and super smooth performance."
+437,Noise ColorFit Watch,2,negative,The Noise ColorFit Watch started lagging after a week of normal usage.
+438,Samsung Galaxy M14,3,neutral,"Okay experience with the Samsung Galaxy M14, delivery took longer than expected."
+439,HP Pavilion Laptop,2,negative,Not great. Facing connectivity and battery drain issues on the HP Pavilion Laptop.
+440,TP-Link WiFi Router,5,positive,Awesome build quality and fast delivery. Highly recommend this TP-Link WiFi Router.
+441,OnePlus Nord Buds,5,positive,Best value for money! The OnePlus Nord Buds exceeded my expectations on Flipkart.
+442,OnePlus Nord Buds,1,negative,"Terrible experience, received a defective OnePlus Nord Buds and return was slow."
+443,Realme Narzo 60,5,positive,"Amazing Realme Narzo 60, great battery life and super smooth performance."
+444,Dell 24-inch Monitor,5,positive,Awesome build quality and fast delivery. Highly recommend this Dell 24-inch Monitor.
+445,Realme Narzo 60,5,positive,Awesome build quality and fast delivery. Highly recommend this Realme Narzo 60.
+446,HP Pavilion Laptop,4,positive,Happy with the HP Pavilion Laptop. Sound and display quality are really nice.
+447,Noise ColorFit Watch,5,positive,Best value for money! The Noise ColorFit Watch exceeded my expectations on Flipkart.
+448,Noise ColorFit Watch,3,neutral,"Okay experience with the Noise ColorFit Watch, delivery took longer than expected."
+449,Samsung Galaxy M14,2,negative,"Disappointed with this Samsung Galaxy M14, quality does not match the description."
+450,boAt Rockerz 450,3,neutral,Average boAt Rockerz 450. Works fine for daily tasks but nothing special.
+451,Samsung Galaxy M14,5,positive,Awesome build quality and fast delivery. Highly recommend this Samsung Galaxy M14.
+452,Dell 24-inch Monitor,4,positive,Happy with the Dell 24-inch Monitor. Sound and display quality are really nice.
+453,Dell 24-inch Monitor,5,positive,Awesome build quality and fast delivery. Highly recommend this Dell 24-inch Monitor.
+454,Samsung Galaxy M14,5,positive,"Amazing Samsung Galaxy M14, great battery life and super smooth performance."
+455,OnePlus Nord Buds,3,neutral,"Okay experience with the OnePlus Nord Buds, delivery took longer than expected."
+456,Logitech Wireless Mouse,4,positive,Happy with the Logitech Wireless Mouse. Sound and display quality are really nice.
+457,Realme Narzo 60,5,positive,Awesome build quality and fast delivery. Highly recommend this Realme Narzo 60.
+458,Realme Narzo 60,5,positive,Best value for money! The Realme Narzo 60 exceeded my expectations on Flipkart.
+459,HP Pavilion Laptop,3,neutral,"Decent HP Pavilion Laptop for the budget, though battery backup could be better."
+460,OnePlus Nord Buds,5,positive,"Amazing OnePlus Nord Buds, great battery life and super smooth performance."
+461,Logitech Wireless Mouse,3,neutral,Average Logitech Wireless Mouse. Works fine for daily tasks but nothing special.
+462,boAt Rockerz 450,4,positive,"Solid performance overall from the boAt Rockerz 450, packaging was good too."
+463,HP Pavilion Laptop,4,positive,"Solid performance overall from the HP Pavilion Laptop, packaging was good too."
+464,Noise ColorFit Watch,5,positive,Awesome build quality and fast delivery. Highly recommend this Noise ColorFit Watch.
+465,Realme Narzo 60,4,positive,Happy with the Realme Narzo 60. Sound and display quality are really nice.
+466,Samsung Galaxy M14,2,negative,Not great. Facing connectivity and battery drain issues on the Samsung Galaxy M14.
+467,Dell 24-inch Monitor,4,positive,"Solid performance overall from the Dell 24-inch Monitor, packaging was good too."
+468,Dell 24-inch Monitor,5,positive,Best value for money! The Dell 24-inch Monitor exceeded my expectations on Flipkart.
+469,Realme Narzo 60,1,negative,Worst Realme Narzo 60 ever. Stopped working completely within two days.
+470,Logitech Wireless Mouse,2,negative,The Logitech Wireless Mouse started lagging after a week of normal usage.
+471,Samsung Galaxy M14,4,positive,"Very good Samsung Galaxy M14 for the price, minor heating during heavy use."
+472,HP Pavilion Laptop,4,positive,Happy with the HP Pavilion Laptop. Sound and display quality are really nice.
+473,TP-Link WiFi Router,5,positive,Best value for money! The TP-Link WiFi Router exceeded my expectations on Flipkart.
+474,Noise ColorFit Watch,5,positive,"Amazing Noise ColorFit Watch, great battery life and super smooth performance."
+475,Samsung Galaxy M14,4,positive,"Very good Samsung Galaxy M14 for the price, minor heating during heavy use."
+476,TP-Link WiFi Router,4,positive,Happy with the TP-Link WiFi Router. Sound and display quality are really nice.
+477,Noise ColorFit Watch,3,neutral,"Okay experience with the Noise ColorFit Watch, delivery took longer than expected."
+478,boAt Rockerz 450,5,positive,"Amazing boAt Rockerz 450, great battery life and super smooth performance."
+479,OnePlus Nord Buds,5,positive,Awesome build quality and fast delivery. Highly recommend this OnePlus Nord Buds.
+480,boAt Rockerz 450,3,neutral,"Okay experience with the boAt Rockerz 450, delivery took longer than expected."
+481,Samsung Galaxy M14,5,positive,Awesome build quality and fast delivery. Highly recommend this Samsung Galaxy M14.
+482,Logitech Wireless Mouse,4,positive,"Solid performance overall from the Logitech Wireless Mouse, packaging was good too."
+483,Logitech Wireless Mouse,3,neutral,"Okay experience with the Logitech Wireless Mouse, delivery took longer than expected."
+484,Noise ColorFit Watch,2,negative,Not great. Facing connectivity and battery drain issues on the Noise ColorFit Watch.
+485,Noise ColorFit Watch,5,positive,"Amazing Noise ColorFit Watch, great battery life and super smooth performance."
+486,Logitech Wireless Mouse,4,positive,Happy with the Logitech Wireless Mouse. Sound and display quality are really nice.
+487,OnePlus Nord Buds,4,positive,Happy with the OnePlus Nord Buds. Sound and display quality are really nice.
+488,TP-Link WiFi Router,5,positive,Best value for money! The TP-Link WiFi Router exceeded my expectations on Flipkart.
+489,Logitech Wireless Mouse,5,positive,Best value for money! The Logitech Wireless Mouse exceeded my expectations on Flipkart.
+490,OnePlus Nord Buds,5,positive,"Amazing OnePlus Nord Buds, great battery life and super smooth performance."
+491,TP-Link WiFi Router,4,positive,"Solid performance overall from the TP-Link WiFi Router, packaging was good too."
+492,TP-Link WiFi Router,1,negative,Total waste of money. Do not buy this TP-Link WiFi Router.
+493,Realme Narzo 60,4,positive,"Solid performance overall from the Realme Narzo 60, packaging was good too."
+494,HP Pavilion Laptop,5,positive,Best value for money! The HP Pavilion Laptop exceeded my expectations on Flipkart.
+495,TP-Link WiFi Router,5,positive,"Amazing TP-Link WiFi Router, great battery life and super smooth performance."
+496,Logitech Wireless Mouse,5,positive,Best value for money! The Logitech Wireless Mouse exceeded my expectations on Flipkart.
+497,Samsung Galaxy M14,4,positive,"Very good Samsung Galaxy M14 for the price, minor heating during heavy use."
+498,Realme Narzo 60,5,positive,Best value for money! The Realme Narzo 60 exceeded my expectations on Flipkart.
+499,Logitech Wireless Mouse,4,positive,"Solid performance overall from the Logitech Wireless Mouse, packaging was good too."
+500,boAt Rockerz 450,4,positive,Happy with the boAt Rockerz 450. Sound and display quality are really nice.
+501,Dell 24-inch Monitor,4,positive,Happy with the Dell 24-inch Monitor. Sound and display quality are really nice.
+502,Realme Narzo 60,2,negative,Not great. Facing connectivity and battery drain issues on the Realme Narzo 60.
+503,Noise ColorFit Watch,5,positive,"Amazing Noise ColorFit Watch, great battery life and super smooth performance."
+504,TP-Link WiFi Router,3,neutral,"Decent TP-Link WiFi Router for the budget, though battery backup could be better."
+505,OnePlus Nord Buds,3,neutral,"Okay experience with the OnePlus Nord Buds, delivery took longer than expected."
+506,boAt Rockerz 450,5,positive,Awesome build quality and fast delivery. Highly recommend this boAt Rockerz 450.
+507,boAt Rockerz 450,1,negative,"Terrible experience, received a defective boAt Rockerz 450 and return was slow."
+508,Dell 24-inch Monitor,5,positive,Awesome build quality and fast delivery. Highly recommend this Dell 24-inch Monitor.
+509,Samsung Galaxy M14,5,positive,Best value for money! The Samsung Galaxy M14 exceeded my expectations on Flipkart.
+510,Noise ColorFit Watch,2,negative,Not great. Facing connectivity and battery drain issues on the Noise ColorFit Watch.
+511,TP-Link WiFi Router,5,positive,Awesome build quality and fast delivery. Highly recommend this TP-Link WiFi Router.
+512,Dell 24-inch Monitor,4,positive,"Very good Dell 24-inch Monitor for the price, minor heating during heavy use."
+513,Noise ColorFit Watch,5,positive,"Amazing Noise ColorFit Watch, great battery life and super smooth performance."
+514,Noise ColorFit Watch,1,negative,"Terrible experience, received a defective Noise ColorFit Watch and return was slow."
+515,HP Pavilion Laptop,5,positive,"Amazing HP Pavilion Laptop, great battery life and super smooth performance."
+516,boAt Rockerz 450,5,positive,"Amazing boAt Rockerz 450, great battery life and super smooth performance."
+517,TP-Link WiFi Router,3,neutral,"Okay experience with the TP-Link WiFi Router, delivery took longer than expected."
+518,TP-Link WiFi Router,5,positive,Best value for money! The TP-Link WiFi Router exceeded my expectations on Flipkart.
+519,boAt Rockerz 450,4,positive,"Very good boAt Rockerz 450 for the price, minor heating during heavy use."
+520,boAt Rockerz 450,5,positive,Awesome build quality and fast delivery. Highly recommend this boAt Rockerz 450.
+521,boAt Rockerz 450,3,neutral,Average boAt Rockerz 450. Works fine for daily tasks but nothing special.
+522,Dell 24-inch Monitor,4,positive,"Solid performance overall from the Dell 24-inch Monitor, packaging was good too."
+523,HP Pavilion Laptop,1,negative,Total waste of money. Do not buy this HP Pavilion Laptop.
+524,OnePlus Nord Buds,3,neutral,"Decent OnePlus Nord Buds for the budget, though battery backup could be better."
+525,HP Pavilion Laptop,4,positive,Happy with the HP Pavilion Laptop. Sound and display quality are really nice.
+526,Logitech Wireless Mouse,1,negative,Worst Logitech Wireless Mouse ever. Stopped working completely within two days.
+527,Noise ColorFit Watch,3,neutral,"Okay experience with the Noise ColorFit Watch, delivery took longer than expected."
+528,Logitech Wireless Mouse,4,positive,Happy with the Logitech Wireless Mouse. Sound and display quality are really nice.
+529,Dell 24-inch Monitor,4,positive,Happy with the Dell 24-inch Monitor. Sound and display quality are really nice.
+530,boAt Rockerz 450,2,negative,Not great. Facing connectivity and battery drain issues on the boAt Rockerz 450.
+531,boAt Rockerz 450,2,negative,"Disappointed with this boAt Rockerz 450, quality does not match the description."
+532,Logitech Wireless Mouse,2,negative,Not great. Facing connectivity and battery drain issues on the Logitech Wireless Mouse.
+533,Samsung Galaxy M14,3,neutral,"Okay experience with the Samsung Galaxy M14, delivery took longer than expected."
+534,Samsung Galaxy M14,5,positive,"Amazing Samsung Galaxy M14, great battery life and super smooth performance."
+535,OnePlus Nord Buds,4,positive,"Solid performance overall from the OnePlus Nord Buds, packaging was good too."
+536,boAt Rockerz 450,2,negative,"Disappointed with this boAt Rockerz 450, quality does not match the description."
+537,HP Pavilion Laptop,2,negative,The HP Pavilion Laptop started lagging after a week of normal usage.
+538,Realme Narzo 60,4,positive,Happy with the Realme Narzo 60. Sound and display quality are really nice.
+539,TP-Link WiFi Router,4,positive,Happy with the TP-Link WiFi Router. Sound and display quality are really nice.
+540,Samsung Galaxy M14,4,positive,"Very good Samsung Galaxy M14 for the price, minor heating during heavy use."
+541,Noise ColorFit Watch,1,negative,Total waste of money. Do not buy this Noise ColorFit Watch.
+542,Noise ColorFit Watch,2,negative,"Disappointed with this Noise ColorFit Watch, quality does not match the description."
+543,Realme Narzo 60,5,positive,Best value for money! The Realme Narzo 60 exceeded my expectations on Flipkart.
+544,boAt Rockerz 450,3,neutral,"Decent boAt Rockerz 450 for the budget, though battery backup could be better."
+545,Logitech Wireless Mouse,3,neutral,Average Logitech Wireless Mouse. Works fine for daily tasks but nothing special.
+546,Realme Narzo 60,5,positive,"Amazing Realme Narzo 60, great battery life and super smooth performance."
+547,TP-Link WiFi Router,1,negative,Total waste of money. Do not buy this TP-Link WiFi Router.
+548,TP-Link WiFi Router,4,positive,Happy with the TP-Link WiFi Router. Sound and display quality are really nice.
+549,HP Pavilion Laptop,5,positive,"Amazing HP Pavilion Laptop, great battery life and super smooth performance."
+550,HP Pavilion Laptop,4,positive,"Solid performance overall from the HP Pavilion Laptop, packaging was good too."
+551,Logitech Wireless Mouse,5,positive,Best value for money! The Logitech Wireless Mouse exceeded my expectations on Flipkart.
+552,TP-Link WiFi Router,5,positive,Awesome build quality and fast delivery. Highly recommend this TP-Link WiFi Router.
+553,HP Pavilion Laptop,3,neutral,"Decent HP Pavilion Laptop for the budget, though battery backup could be better."
+554,Dell 24-inch Monitor,5,positive,Best value for money! The Dell 24-inch Monitor exceeded my expectations on Flipkart.
+555,HP Pavilion Laptop,4,positive,"Very good HP Pavilion Laptop for the price, minor heating during heavy use."
+556,Samsung Galaxy M14,4,positive,Happy with the Samsung Galaxy M14. Sound and display quality are really nice.
+557,Samsung Galaxy M14,1,negative,Total waste of money. Do not buy this Samsung Galaxy M14.
+558,TP-Link WiFi Router,2,negative,Not great. Facing connectivity and battery drain issues on the TP-Link WiFi Router.
+559,TP-Link WiFi Router,5,positive,Best value for money! The TP-Link WiFi Router exceeded my expectations on Flipkart.
+560,Realme Narzo 60,3,neutral,"Decent Realme Narzo 60 for the budget, though battery backup could be better."
+561,OnePlus Nord Buds,3,neutral,"Decent OnePlus Nord Buds for the budget, though battery backup could be better."
+562,Samsung Galaxy M14,5,positive,Awesome build quality and fast delivery. Highly recommend this Samsung Galaxy M14.
+563,Samsung Galaxy M14,3,neutral,"Okay experience with the Samsung Galaxy M14, delivery took longer than expected."
+564,Noise ColorFit Watch,5,positive,Best value for money! The Noise ColorFit Watch exceeded my expectations on Flipkart.
+565,TP-Link WiFi Router,5,positive,Awesome build quality and fast delivery. Highly recommend this TP-Link WiFi Router.
+566,boAt Rockerz 450,2,negative,Not great. Facing connectivity and battery drain issues on the boAt Rockerz 450.
+567,Logitech Wireless Mouse,1,negative,"Terrible experience, received a defective Logitech Wireless Mouse and return was slow."
+568,boAt Rockerz 450,2,negative,"Disappointed with this boAt Rockerz 450, quality does not match the description."
+569,Logitech Wireless Mouse,5,positive,"Amazing Logitech Wireless Mouse, great battery life and super smooth performance."
+570,Realme Narzo 60,2,negative,"Disappointed with this Realme Narzo 60, quality does not match the description."
+571,Noise ColorFit Watch,1,negative,Total waste of money. Do not buy this Noise ColorFit Watch.
+572,Dell 24-inch Monitor,1,negative,Total waste of money. Do not buy this Dell 24-inch Monitor.
+573,Logitech Wireless Mouse,5,positive,Awesome build quality and fast delivery. Highly recommend this Logitech Wireless Mouse.
+574,HP Pavilion Laptop,5,positive,"Amazing HP Pavilion Laptop, great battery life and super smooth performance."
+575,Noise ColorFit Watch,5,positive,Best value for money! The Noise ColorFit Watch exceeded my expectations on Flipkart.
+576,Dell 24-inch Monitor,2,negative,Not great. Facing connectivity and battery drain issues on the Dell 24-inch Monitor.
+577,Logitech Wireless Mouse,2,negative,The Logitech Wireless Mouse started lagging after a week of normal usage.
+578,Noise ColorFit Watch,1,negative,"Terrible experience, received a defective Noise ColorFit Watch and return was slow."
+579,Logitech Wireless Mouse,4,positive,"Solid performance overall from the Logitech Wireless Mouse, packaging was good too."
+580,OnePlus Nord Buds,2,negative,Not great. Facing connectivity and battery drain issues on the OnePlus Nord Buds.
+581,Dell 24-inch Monitor,5,positive,Awesome build quality and fast delivery. Highly recommend this Dell 24-inch Monitor.
+582,boAt Rockerz 450,4,positive,Happy with the boAt Rockerz 450. Sound and display quality are really nice.
+583,Samsung Galaxy M14,5,positive,Awesome build quality and fast delivery. Highly recommend this Samsung Galaxy M14.
+584,OnePlus Nord Buds,5,positive,Awesome build quality and fast delivery. Highly recommend this OnePlus Nord Buds.
+585,Dell 24-inch Monitor,5,positive,Best value for money! The Dell 24-inch Monitor exceeded my expectations on Flipkart.
+586,Noise ColorFit Watch,4,positive,"Solid performance overall from the Noise ColorFit Watch, packaging was good too."
+587,Noise ColorFit Watch,3,neutral,"Decent Noise ColorFit Watch for the budget, though battery backup could be better."
+588,OnePlus Nord Buds,3,neutral,Average OnePlus Nord Buds. Works fine for daily tasks but nothing special.
+589,Samsung Galaxy M14,3,neutral,"Decent Samsung Galaxy M14 for the budget, though battery backup could be better."
+590,Noise ColorFit Watch,4,positive,"Solid performance overall from the Noise ColorFit Watch, packaging was good too."
+591,boAt Rockerz 450,1,negative,Worst boAt Rockerz 450 ever. Stopped working completely within two days.
+592,Logitech Wireless Mouse,5,positive,"Amazing Logitech Wireless Mouse, great battery life and super smooth performance."
+593,HP Pavilion Laptop,3,neutral,"Decent HP Pavilion Laptop for the budget, though battery backup could be better."
+594,Noise ColorFit Watch,4,positive,"Solid performance overall from the Noise ColorFit Watch, packaging was good too."
+595,Realme Narzo 60,3,neutral,"Okay experience with the Realme Narzo 60, delivery took longer than expected."
+596,Logitech Wireless Mouse,1,negative,"Terrible experience, received a defective Logitech Wireless Mouse and return was slow."
+597,Logitech Wireless Mouse,3,neutral,"Okay experience with the Logitech Wireless Mouse, delivery took longer than expected."
+598,boAt Rockerz 450,4,positive,Happy with the boAt Rockerz 450. Sound and display quality are really nice.
+599,Noise ColorFit Watch,3,neutral,Average Noise ColorFit Watch. Works fine for daily tasks but nothing special.
+600,Samsung Galaxy M14,5,positive,"Amazing Samsung Galaxy M14, great battery life and super smooth performance."
+601,Logitech Wireless Mouse,4,positive,"Solid performance overall from the Logitech Wireless Mouse, packaging was good too."
+602,Samsung Galaxy M14,5,positive,Best value for money! The Samsung Galaxy M14 exceeded my expectations on Flipkart.
+603,Logitech Wireless Mouse,5,positive,Awesome build quality and fast delivery. Highly recommend this Logitech Wireless Mouse.
+604,OnePlus Nord Buds,3,neutral,"Decent OnePlus Nord Buds for the budget, though battery backup could be better."
+605,HP Pavilion Laptop,5,positive,"Amazing HP Pavilion Laptop, great battery life and super smooth performance."
+606,Logitech Wireless Mouse,5,positive,Awesome build quality and fast delivery. Highly recommend this Logitech Wireless Mouse.
+607,Logitech Wireless Mouse,1,negative,Total waste of money. Do not buy this Logitech Wireless Mouse.
+608,Noise ColorFit Watch,3,neutral,"Okay experience with the Noise ColorFit Watch, delivery took longer than expected."
+609,Samsung Galaxy M14,4,positive,Happy with the Samsung Galaxy M14. Sound and display quality are really nice.
+610,OnePlus Nord Buds,2,negative,Not great. Facing connectivity and battery drain issues on the OnePlus Nord Buds.
+611,boAt Rockerz 450,2,negative,Not great. Facing connectivity and battery drain issues on the boAt Rockerz 450.
+612,HP Pavilion Laptop,5,positive,"Amazing HP Pavilion Laptop, great battery life and super smooth performance."
+613,boAt Rockerz 450,5,positive,Best value for money! The boAt Rockerz 450 exceeded my expectations on Flipkart.
+614,Realme Narzo 60,4,positive,"Solid performance overall from the Realme Narzo 60, packaging was good too."
+615,Noise ColorFit Watch,4,positive,"Solid performance overall from the Noise ColorFit Watch, packaging was good too."
+616,boAt Rockerz 450,3,neutral,Average boAt Rockerz 450. Works fine for daily tasks but nothing special.
+617,Samsung Galaxy M14,5,positive,Awesome build quality and fast delivery. Highly recommend this Samsung Galaxy M14.
+618,Logitech Wireless Mouse,4,positive,Happy with the Logitech Wireless Mouse. Sound and display quality are really nice.
+619,Samsung Galaxy M14,5,positive,Best value for money! The Samsung Galaxy M14 exceeded my expectations on Flipkart.
+620,Samsung Galaxy M14,4,positive,"Solid performance overall from the Samsung Galaxy M14, packaging was good too."
+621,TP-Link WiFi Router,5,positive,Awesome build quality and fast delivery. Highly recommend this TP-Link WiFi Router.
+622,boAt Rockerz 450,3,neutral,Average boAt Rockerz 450. Works fine for daily tasks but nothing special.
+623,Dell 24-inch Monitor,4,positive,"Very good Dell 24-inch Monitor for the price, minor heating during heavy use."
+624,Samsung Galaxy M14,4,positive,Happy with the Samsung Galaxy M14. Sound and display quality are really nice.
+625,boAt Rockerz 450,5,positive,Awesome build quality and fast delivery. Highly recommend this boAt Rockerz 450.
+626,HP Pavilion Laptop,5,positive,Awesome build quality and fast delivery. Highly recommend this HP Pavilion Laptop.
+627,OnePlus Nord Buds,2,negative,The OnePlus Nord Buds started lagging after a week of normal usage.
+628,HP Pavilion Laptop,3,neutral,"Okay experience with the HP Pavilion Laptop, delivery took longer than expected."
+629,OnePlus Nord Buds,5,positive,Best value for money! The OnePlus Nord Buds exceeded my expectations on Flipkart.
+630,TP-Link WiFi Router,5,positive,Awesome build quality and fast delivery. Highly recommend this TP-Link WiFi Router.
+631,boAt Rockerz 450,4,positive,"Solid performance overall from the boAt Rockerz 450, packaging was good too."
+632,boAt Rockerz 450,5,positive,Awesome build quality and fast delivery. Highly recommend this boAt Rockerz 450.
+633,Noise ColorFit Watch,2,negative,Not great. Facing connectivity and battery drain issues on the Noise ColorFit Watch.
+634,Realme Narzo 60,2,negative,"Disappointed with this Realme Narzo 60, quality does not match the description."
+635,Samsung Galaxy M14,5,positive,Awesome build quality and fast delivery. Highly recommend this Samsung Galaxy M14.
+636,OnePlus Nord Buds,3,neutral,"Okay experience with the OnePlus Nord Buds, delivery took longer than expected."
+637,Dell 24-inch Monitor,3,neutral,Average Dell 24-inch Monitor. Works fine for daily tasks but nothing special.
+638,Logitech Wireless Mouse,2,negative,Not great. Facing connectivity and battery drain issues on the Logitech Wireless Mouse.
+639,OnePlus Nord Buds,3,neutral,"Decent OnePlus Nord Buds for the budget, though battery backup could be better."
+640,Logitech Wireless Mouse,5,positive,Awesome build quality and fast delivery. Highly recommend this Logitech Wireless Mouse.
+641,Dell 24-inch Monitor,5,positive,"Amazing Dell 24-inch Monitor, great battery life and super smooth performance."
+642,Realme Narzo 60,5,positive,Best value for money! The Realme Narzo 60 exceeded my expectations on Flipkart.
+643,Logitech Wireless Mouse,4,positive,Happy with the Logitech Wireless Mouse. Sound and display quality are really nice.
+644,boAt Rockerz 450,5,positive,Awesome build quality and fast delivery. Highly recommend this boAt Rockerz 450.
+645,Noise ColorFit Watch,3,neutral,"Decent Noise ColorFit Watch for the budget, though battery backup could be better."
+646,Dell 24-inch Monitor,5,positive,Best value for money! The Dell 24-inch Monitor exceeded my expectations on Flipkart.
+647,TP-Link WiFi Router,4,positive,Happy with the TP-Link WiFi Router. Sound and display quality are really nice.
+648,HP Pavilion Laptop,4,positive,Happy with the HP Pavilion Laptop. Sound and display quality are really nice.
+649,Logitech Wireless Mouse,5,positive,"Amazing Logitech Wireless Mouse, great battery life and super smooth performance."
+650,Realme Narzo 60,5,positive,Best value for money! The Realme Narzo 60 exceeded my expectations on Flipkart.
+651,Dell 24-inch Monitor,5,positive,"Amazing Dell 24-inch Monitor, great battery life and super smooth performance."
+652,Noise ColorFit Watch,1,negative,Total waste of money. Do not buy this Noise ColorFit Watch.
+653,Noise ColorFit Watch,5,positive,"Amazing Noise ColorFit Watch, great battery life and super smooth performance."
+654,Logitech Wireless Mouse,1,negative,"Terrible experience, received a defective Logitech Wireless Mouse and return was slow."
+655,Logitech Wireless Mouse,2,negative,The Logitech Wireless Mouse started lagging after a week of normal usage.
+656,Realme Narzo 60,5,positive,Best value for money! The Realme Narzo 60 exceeded my expectations on Flipkart.
+657,TP-Link WiFi Router,4,positive,"Very good TP-Link WiFi Router for the price, minor heating during heavy use."
+658,HP Pavilion Laptop,4,positive,"Very good HP Pavilion Laptop for the price, minor heating during heavy use."
+659,Realme Narzo 60,5,positive,Awesome build quality and fast delivery. Highly recommend this Realme Narzo 60.
+660,Logitech Wireless Mouse,5,positive,"Amazing Logitech Wireless Mouse, great battery life and super smooth performance."
+661,Samsung Galaxy M14,4,positive,Happy with the Samsung Galaxy M14. Sound and display quality are really nice.
+662,Noise ColorFit Watch,3,neutral,"Decent Noise ColorFit Watch for the budget, though battery backup could be better."
+663,Realme Narzo 60,4,positive,"Solid performance overall from the Realme Narzo 60, packaging was good too."
+664,TP-Link WiFi Router,5,positive,Awesome build quality and fast delivery. Highly recommend this TP-Link WiFi Router.
+665,OnePlus Nord Buds,5,positive,Awesome build quality and fast delivery. Highly recommend this OnePlus Nord Buds.
+666,Logitech Wireless Mouse,3,neutral,"Decent Logitech Wireless Mouse for the budget, though battery backup could be better."
+667,Samsung Galaxy M14,5,positive,"Amazing Samsung Galaxy M14, great battery life and super smooth performance."
+668,Dell 24-inch Monitor,4,positive,Happy with the Dell 24-inch Monitor. Sound and display quality are really nice.
+669,TP-Link WiFi Router,1,negative,Worst TP-Link WiFi Router ever. Stopped working completely within two days.
+670,HP Pavilion Laptop,3,neutral,"Decent HP Pavilion Laptop for the budget, though battery backup could be better."
+671,TP-Link WiFi Router,5,positive,"Amazing TP-Link WiFi Router, great battery life and super smooth performance."
+672,boAt Rockerz 450,3,neutral,"Decent boAt Rockerz 450 for the budget, though battery backup could be better."
+673,TP-Link WiFi Router,4,positive,"Solid performance overall from the TP-Link WiFi Router, packaging was good too."
+674,TP-Link WiFi Router,5,positive,Awesome build quality and fast delivery. Highly recommend this TP-Link WiFi Router.
+675,Noise ColorFit Watch,5,positive,Awesome build quality and fast delivery. Highly recommend this Noise ColorFit Watch.
+676,OnePlus Nord Buds,4,positive,"Solid performance overall from the OnePlus Nord Buds, packaging was good too."
+677,TP-Link WiFi Router,4,positive,"Solid performance overall from the TP-Link WiFi Router, packaging was good too."
+678,OnePlus Nord Buds,4,positive,"Very good OnePlus Nord Buds for the price, minor heating during heavy use."
+679,Noise ColorFit Watch,5,positive,"Amazing Noise ColorFit Watch, great battery life and super smooth performance."
+680,Dell 24-inch Monitor,4,positive,"Solid performance overall from the Dell 24-inch Monitor, packaging was good too."
+681,Realme Narzo 60,4,positive,Happy with the Realme Narzo 60. Sound and display quality are really nice.
+682,HP Pavilion Laptop,3,neutral,"Okay experience with the HP Pavilion Laptop, delivery took longer than expected."
+683,Logitech Wireless Mouse,5,positive,Awesome build quality and fast delivery. Highly recommend this Logitech Wireless Mouse.
+684,Dell 24-inch Monitor,5,positive,Awesome build quality and fast delivery. Highly recommend this Dell 24-inch Monitor.
+685,HP Pavilion Laptop,5,positive,Awesome build quality and fast delivery. Highly recommend this HP Pavilion Laptop.
+686,Samsung Galaxy M14,5,positive,Best value for money! The Samsung Galaxy M14 exceeded my expectations on Flipkart.
+687,Noise ColorFit Watch,4,positive,Happy with the Noise ColorFit Watch. Sound and display quality are really nice.
+688,HP Pavilion Laptop,4,positive,"Solid performance overall from the HP Pavilion Laptop, packaging was good too."
+689,Logitech Wireless Mouse,2,negative,Not great. Facing connectivity and battery drain issues on the Logitech Wireless Mouse.
+690,Realme Narzo 60,3,neutral,"Okay experience with the Realme Narzo 60, delivery took longer than expected."
+691,HP Pavilion Laptop,4,positive,"Solid performance overall from the HP Pavilion Laptop, packaging was good too."
+692,Logitech Wireless Mouse,4,positive,Happy with the Logitech Wireless Mouse. Sound and display quality are really nice.
+693,boAt Rockerz 450,4,positive,"Solid performance overall from the boAt Rockerz 450, packaging was good too."
+694,Noise ColorFit Watch,4,positive,"Solid performance overall from the Noise ColorFit Watch, packaging was good too."
+695,OnePlus Nord Buds,3,neutral,Average OnePlus Nord Buds. Works fine for daily tasks but nothing special.
+696,HP Pavilion Laptop,5,positive,Best value for money! The HP Pavilion Laptop exceeded my expectations on Flipkart.
+697,HP Pavilion Laptop,1,negative,"Terrible experience, received a defective HP Pavilion Laptop and return was slow."
+698,OnePlus Nord Buds,3,neutral,"Okay experience with the OnePlus Nord Buds, delivery took longer than expected."
+699,Logitech Wireless Mouse,5,positive,Best value for money! The Logitech Wireless Mouse exceeded my expectations on Flipkart.
+700,TP-Link WiFi Router,1,negative,Total waste of money. Do not buy this TP-Link WiFi Router.
+701,OnePlus Nord Buds,5,positive,Awesome build quality and fast delivery. Highly recommend this OnePlus Nord Buds.
+702,TP-Link WiFi Router,4,positive,Happy with the TP-Link WiFi Router. Sound and display quality are really nice.
+703,Noise ColorFit Watch,1,negative,Worst Noise ColorFit Watch ever. Stopped working completely within two days.
+704,OnePlus Nord Buds,5,positive,Awesome build quality and fast delivery. Highly recommend this OnePlus Nord Buds.
+705,Samsung Galaxy M14,5,positive,Best value for money! The Samsung Galaxy M14 exceeded my expectations on Flipkart.
+706,OnePlus Nord Buds,3,neutral,Average OnePlus Nord Buds. Works fine for daily tasks but nothing special.
+707,HP Pavilion Laptop,2,negative,The HP Pavilion Laptop started lagging after a week of normal usage.
+708,TP-Link WiFi Router,3,neutral,Average TP-Link WiFi Router. Works fine for daily tasks but nothing special.
+709,Samsung Galaxy M14,3,neutral,"Okay experience with the Samsung Galaxy M14, delivery took longer than expected."
+710,HP Pavilion Laptop,5,positive,Awesome build quality and fast delivery. Highly recommend this HP Pavilion Laptop.
+711,TP-Link WiFi Router,5,positive,"Amazing TP-Link WiFi Router, great battery life and super smooth performance."
+712,Realme Narzo 60,5,positive,Best value for money! The Realme Narzo 60 exceeded my expectations on Flipkart.
+713,Logitech Wireless Mouse,5,positive,"Amazing Logitech Wireless Mouse, great battery life and super smooth performance."
+714,Realme Narzo 60,1,negative,Worst Realme Narzo 60 ever. Stopped working completely within two days.
+715,Dell 24-inch Monitor,3,neutral,"Decent Dell 24-inch Monitor for the budget, though battery backup could be better."
+716,Logitech Wireless Mouse,3,neutral,"Decent Logitech Wireless Mouse for the budget, though battery backup could be better."
+717,Noise ColorFit Watch,5,positive,"Amazing Noise ColorFit Watch, great battery life and super smooth performance."
+718,Samsung Galaxy M14,3,neutral,Average Samsung Galaxy M14. Works fine for daily tasks but nothing special.
+719,TP-Link WiFi Router,3,neutral,Average TP-Link WiFi Router. Works fine for daily tasks but nothing special.
+720,boAt Rockerz 450,4,positive,"Very good boAt Rockerz 450 for the price, minor heating during heavy use."
+721,Realme Narzo 60,1,negative,"Terrible experience, received a defective Realme Narzo 60 and return was slow."
+722,Logitech Wireless Mouse,5,positive,Awesome build quality and fast delivery. Highly recommend this Logitech Wireless Mouse.
+723,OnePlus Nord Buds,2,negative,"Disappointed with this OnePlus Nord Buds, quality does not match the description."
+724,OnePlus Nord Buds,4,positive,"Very good OnePlus Nord Buds for the price, minor heating during heavy use."
+725,Noise ColorFit Watch,5,positive,Awesome build quality and fast delivery. Highly recommend this Noise ColorFit Watch.
+726,TP-Link WiFi Router,4,positive,"Very good TP-Link WiFi Router for the price, minor heating during heavy use."
+727,TP-Link WiFi Router,4,positive,"Very good TP-Link WiFi Router for the price, minor heating during heavy use."
+728,Samsung Galaxy M14,5,positive,Awesome build quality and fast delivery. Highly recommend this Samsung Galaxy M14.
+729,Logitech Wireless Mouse,3,neutral,"Okay experience with the Logitech Wireless Mouse, delivery took longer than expected."
+730,boAt Rockerz 450,5,positive,Best value for money! The boAt Rockerz 450 exceeded my expectations on Flipkart.
+731,OnePlus Nord Buds,4,positive,"Very good OnePlus Nord Buds for the price, minor heating during heavy use."
+732,boAt Rockerz 450,3,neutral,"Okay experience with the boAt Rockerz 450, delivery took longer than expected."
+733,Dell 24-inch Monitor,2,negative,Not great. Facing connectivity and battery drain issues on the Dell 24-inch Monitor.
+734,Noise ColorFit Watch,5,positive,Awesome build quality and fast delivery. Highly recommend this Noise ColorFit Watch.
+735,Samsung Galaxy M14,5,positive,"Amazing Samsung Galaxy M14, great battery life and super smooth performance."
+736,Logitech Wireless Mouse,5,positive,"Amazing Logitech Wireless Mouse, great battery life and super smooth performance."
+737,Realme Narzo 60,5,positive,"Amazing Realme Narzo 60, great battery life and super smooth performance."
+738,Logitech Wireless Mouse,3,neutral,"Decent Logitech Wireless Mouse for the budget, though battery backup could be better."
+739,OnePlus Nord Buds,4,positive,"Solid performance overall from the OnePlus Nord Buds, packaging was good too."
+740,Realme Narzo 60,5,positive,Best value for money! The Realme Narzo 60 exceeded my expectations on Flipkart.
+741,HP Pavilion Laptop,5,positive,"Amazing HP Pavilion Laptop, great battery life and super smooth performance."
+742,Logitech Wireless Mouse,5,positive,Best value for money! The Logitech Wireless Mouse exceeded my expectations on Flipkart.
+743,TP-Link WiFi Router,1,negative,Total waste of money. Do not buy this TP-Link WiFi Router.
+744,OnePlus Nord Buds,3,neutral,"Okay experience with the OnePlus Nord Buds, delivery took longer than expected."
+745,OnePlus Nord Buds,4,positive,"Very good OnePlus Nord Buds for the price, minor heating during heavy use."
+746,HP Pavilion Laptop,1,negative,"Terrible experience, received a defective HP Pavilion Laptop and return was slow."
+747,boAt Rockerz 450,4,positive,"Solid performance overall from the boAt Rockerz 450, packaging was good too."
+748,Noise ColorFit Watch,4,positive,"Solid performance overall from the Noise ColorFit Watch, packaging was good too."
+749,Logitech Wireless Mouse,3,neutral,"Okay experience with the Logitech Wireless Mouse, delivery took longer than expected."
+750,HP Pavilion Laptop,3,neutral,"Okay experience with the HP Pavilion Laptop, delivery took longer than expected."
+751,Samsung Galaxy M14,4,positive,"Solid performance overall from the Samsung Galaxy M14, packaging was good too."
+752,Noise ColorFit Watch,5,positive,Awesome build quality and fast delivery. Highly recommend this Noise ColorFit Watch.
+753,Samsung Galaxy M14,5,positive,Awesome build quality and fast delivery. Highly recommend this Samsung Galaxy M14.
+754,TP-Link WiFi Router,5,positive,Awesome build quality and fast delivery. Highly recommend this TP-Link WiFi Router.
+755,boAt Rockerz 450,5,positive,Awesome build quality and fast delivery. Highly recommend this boAt Rockerz 450.
+756,Logitech Wireless Mouse,5,positive,"Amazing Logitech Wireless Mouse, great battery life and super smooth performance."
+757,Logitech Wireless Mouse,5,positive,Awesome build quality and fast delivery. Highly recommend this Logitech Wireless Mouse.
+758,Logitech Wireless Mouse,2,negative,The Logitech Wireless Mouse started lagging after a week of normal usage.
+759,boAt Rockerz 450,4,positive,Happy with the boAt Rockerz 450. Sound and display quality are really nice.
+760,Realme Narzo 60,4,positive,"Solid performance overall from the Realme Narzo 60, packaging was good too."
+761,OnePlus Nord Buds,3,neutral,"Decent OnePlus Nord Buds for the budget, though battery backup could be better."
+762,OnePlus Nord Buds,2,negative,Not great. Facing connectivity and battery drain issues on the OnePlus Nord Buds.
+763,HP Pavilion Laptop,4,positive,"Very good HP Pavilion Laptop for the price, minor heating during heavy use."
+764,Dell 24-inch Monitor,5,positive,"Amazing Dell 24-inch Monitor, great battery life and super smooth performance."
+765,TP-Link WiFi Router,1,negative,Worst TP-Link WiFi Router ever. Stopped working completely within two days.
+766,Logitech Wireless Mouse,5,positive,Best value for money! The Logitech Wireless Mouse exceeded my expectations on Flipkart.
+767,boAt Rockerz 450,3,neutral,"Okay experience with the boAt Rockerz 450, delivery took longer than expected."
+768,Dell 24-inch Monitor,4,positive,Happy with the Dell 24-inch Monitor. Sound and display quality are really nice.
+769,Logitech Wireless Mouse,2,negative,The Logitech Wireless Mouse started lagging after a week of normal usage.
+770,Dell 24-inch Monitor,5,positive,Awesome build quality and fast delivery. Highly recommend this Dell 24-inch Monitor.
+771,TP-Link WiFi Router,5,positive,Best value for money! The TP-Link WiFi Router exceeded my expectations on Flipkart.
+772,Samsung Galaxy M14,5,positive,Awesome build quality and fast delivery. Highly recommend this Samsung Galaxy M14.
+773,Dell 24-inch Monitor,4,positive,"Solid performance overall from the Dell 24-inch Monitor, packaging was good too."
+774,HP Pavilion Laptop,2,negative,"Disappointed with this HP Pavilion Laptop, quality does not match the description."
+775,OnePlus Nord Buds,4,positive,"Solid performance overall from the OnePlus Nord Buds, packaging was good too."
+776,TP-Link WiFi Router,4,positive,Happy with the TP-Link WiFi Router. Sound and display quality are really nice.
+777,HP Pavilion Laptop,5,positive,Best value for money! The HP Pavilion Laptop exceeded my expectations on Flipkart.
+778,boAt Rockerz 450,5,positive,Awesome build quality and fast delivery. Highly recommend this boAt Rockerz 450.
+779,Samsung Galaxy M14,5,positive,Awesome build quality and fast delivery. Highly recommend this Samsung Galaxy M14.
+780,Dell 24-inch Monitor,3,neutral,Average Dell 24-inch Monitor. Works fine for daily tasks but nothing special.
+781,HP Pavilion Laptop,5,positive,"Amazing HP Pavilion Laptop, great battery life and super smooth performance."
+782,Realme Narzo 60,4,positive,"Solid performance overall from the Realme Narzo 60, packaging was good too."
+783,Realme Narzo 60,5,positive,"Amazing Realme Narzo 60, great battery life and super smooth performance."
+784,Dell 24-inch Monitor,4,positive,"Solid performance overall from the Dell 24-inch Monitor, packaging was good too."
+785,HP Pavilion Laptop,3,neutral,Average HP Pavilion Laptop. Works fine for daily tasks but nothing special.
+786,boAt Rockerz 450,4,positive,Happy with the boAt Rockerz 450. Sound and display quality are really nice.
+787,HP Pavilion Laptop,2,negative,Not great. Facing connectivity and battery drain issues on the HP Pavilion Laptop.
+788,Noise ColorFit Watch,4,positive,"Solid performance overall from the Noise ColorFit Watch, packaging was good too."
+789,Noise ColorFit Watch,5,positive,"Amazing Noise ColorFit Watch, great battery life and super smooth performance."
+790,TP-Link WiFi Router,5,positive,Best value for money! The TP-Link WiFi Router exceeded my expectations on Flipkart.
+791,OnePlus Nord Buds,5,positive,Awesome build quality and fast delivery. Highly recommend this OnePlus Nord Buds.
+792,boAt Rockerz 450,3,neutral,"Decent boAt Rockerz 450 for the budget, though battery backup could be better."
+793,TP-Link WiFi Router,4,positive,Happy with the TP-Link WiFi Router. Sound and display quality are really nice.
+794,Dell 24-inch Monitor,2,negative,The Dell 24-inch Monitor started lagging after a week of normal usage.
+795,Dell 24-inch Monitor,4,positive,Happy with the Dell 24-inch Monitor. Sound and display quality are really nice.
+796,Dell 24-inch Monitor,5,positive,Awesome build quality and fast delivery. Highly recommend this Dell 24-inch Monitor.
+797,Logitech Wireless Mouse,5,positive,"Amazing Logitech Wireless Mouse, great battery life and super smooth performance."
+798,OnePlus Nord Buds,2,negative,"Disappointed with this OnePlus Nord Buds, quality does not match the description."
+799,Logitech Wireless Mouse,1,negative,Total waste of money. Do not buy this Logitech Wireless Mouse.
+800,Dell 24-inch Monitor,1,negative,Total waste of money. Do not buy this Dell 24-inch Monitor.
+801,TP-Link WiFi Router,5,positive,"Amazing TP-Link WiFi Router, great battery life and super smooth performance."
+802,OnePlus Nord Buds,5,positive,Awesome build quality and fast delivery. Highly recommend this OnePlus Nord Buds.
+803,Samsung Galaxy M14,1,negative,"Terrible experience, received a defective Samsung Galaxy M14 and return was slow."
+804,Samsung Galaxy M14,4,positive,"Very good Samsung Galaxy M14 for the price, minor heating during heavy use."
+805,Realme Narzo 60,5,positive,Awesome build quality and fast delivery. Highly recommend this Realme Narzo 60.
+806,Realme Narzo 60,2,negative,"Disappointed with this Realme Narzo 60, quality does not match the description."
+807,TP-Link WiFi Router,5,positive,"Amazing TP-Link WiFi Router, great battery life and super smooth performance."
+808,Noise ColorFit Watch,5,positive,"Amazing Noise ColorFit Watch, great battery life and super smooth performance."
+809,HP Pavilion Laptop,1,negative,Total waste of money. Do not buy this HP Pavilion Laptop.
+810,Samsung Galaxy M14,3,neutral,"Decent Samsung Galaxy M14 for the budget, though battery backup could be better."
+811,HP Pavilion Laptop,3,neutral,"Okay experience with the HP Pavilion Laptop, delivery took longer than expected."
+812,HP Pavilion Laptop,4,positive,"Very good HP Pavilion Laptop for the price, minor heating during heavy use."
+813,TP-Link WiFi Router,5,positive,Best value for money! The TP-Link WiFi Router exceeded my expectations on Flipkart.
+814,Dell 24-inch Monitor,4,positive,"Solid performance overall from the Dell 24-inch Monitor, packaging was good too."
+815,Noise ColorFit Watch,5,positive,Best value for money! The Noise ColorFit Watch exceeded my expectations on Flipkart.
+816,TP-Link WiFi Router,2,negative,The TP-Link WiFi Router started lagging after a week of normal usage.
+817,Samsung Galaxy M14,2,negative,Not great. Facing connectivity and battery drain issues on the Samsung Galaxy M14.
+818,Logitech Wireless Mouse,3,neutral,"Decent Logitech Wireless Mouse for the budget, though battery backup could be better."
+819,HP Pavilion Laptop,4,positive,Happy with the HP Pavilion Laptop. Sound and display quality are really nice.
+820,Realme Narzo 60,4,positive,"Very good Realme Narzo 60 for the price, minor heating during heavy use."
+821,boAt Rockerz 450,5,positive,Awesome build quality and fast delivery. Highly recommend this boAt Rockerz 450.
+822,Dell 24-inch Monitor,5,positive,"Amazing Dell 24-inch Monitor, great battery life and super smooth performance."
+823,Noise ColorFit Watch,5,positive,Awesome build quality and fast delivery. Highly recommend this Noise ColorFit Watch.
+824,HP Pavilion Laptop,4,positive,"Solid performance overall from the HP Pavilion Laptop, packaging was good too."
+825,Noise ColorFit Watch,5,positive,Best value for money! The Noise ColorFit Watch exceeded my expectations on Flipkart.
+826,Logitech Wireless Mouse,4,positive,"Solid performance overall from the Logitech Wireless Mouse, packaging was good too."
+827,Noise ColorFit Watch,5,positive,Awesome build quality and fast delivery. Highly recommend this Noise ColorFit Watch.
+828,TP-Link WiFi Router,4,positive,"Solid performance overall from the TP-Link WiFi Router, packaging was good too."
+829,Realme Narzo 60,4,positive,"Very good Realme Narzo 60 for the price, minor heating during heavy use."
+830,Realme Narzo 60,3,neutral,"Decent Realme Narzo 60 for the budget, though battery backup could be better."
+831,boAt Rockerz 450,2,negative,"Disappointed with this boAt Rockerz 450, quality does not match the description."
+832,Samsung Galaxy M14,3,neutral,Average Samsung Galaxy M14. Works fine for daily tasks but nothing special.
+833,HP Pavilion Laptop,4,positive,Happy with the HP Pavilion Laptop. Sound and display quality are really nice.
+834,Realme Narzo 60,3,neutral,"Okay experience with the Realme Narzo 60, delivery took longer than expected."
+835,Logitech Wireless Mouse,3,neutral,Average Logitech Wireless Mouse. Works fine for daily tasks but nothing special.
+836,Realme Narzo 60,4,positive,Happy with the Realme Narzo 60. Sound and display quality are really nice.
+837,Realme Narzo 60,5,positive,Awesome build quality and fast delivery. Highly recommend this Realme Narzo 60.
+838,OnePlus Nord Buds,4,positive,Happy with the OnePlus Nord Buds. Sound and display quality are really nice.
+839,Realme Narzo 60,4,positive,"Solid performance overall from the Realme Narzo 60, packaging was good too."
+840,Dell 24-inch Monitor,2,negative,"Disappointed with this Dell 24-inch Monitor, quality does not match the description."
+841,Samsung Galaxy M14,1,negative,Total waste of money. Do not buy this Samsung Galaxy M14.
+842,boAt Rockerz 450,5,positive,Awesome build quality and fast delivery. Highly recommend this boAt Rockerz 450.
+843,TP-Link WiFi Router,5,positive,Best value for money! The TP-Link WiFi Router exceeded my expectations on Flipkart.
+844,OnePlus Nord Buds,2,negative,"Disappointed with this OnePlus Nord Buds, quality does not match the description."
+845,Noise ColorFit Watch,1,negative,"Terrible experience, received a defective Noise ColorFit Watch and return was slow."
+846,HP Pavilion Laptop,1,negative,Worst HP Pavilion Laptop ever. Stopped working completely within two days.
+847,OnePlus Nord Buds,3,neutral,Average OnePlus Nord Buds. Works fine for daily tasks but nothing special.
+848,Realme Narzo 60,5,positive,Best value for money! The Realme Narzo 60 exceeded my expectations on Flipkart.
+849,Dell 24-inch Monitor,4,positive,"Very good Dell 24-inch Monitor for the price, minor heating during heavy use."
+850,Realme Narzo 60,3,neutral,Average Realme Narzo 60. Works fine for daily tasks but nothing special.
+851,Logitech Wireless Mouse,2,negative,Not great. Facing connectivity and battery drain issues on the Logitech Wireless Mouse.
+852,Noise ColorFit Watch,4,positive,"Very good Noise ColorFit Watch for the price, minor heating during heavy use."
+853,TP-Link WiFi Router,1,negative,Worst TP-Link WiFi Router ever. Stopped working completely within two days.
+854,HP Pavilion Laptop,1,negative,Total waste of money. Do not buy this HP Pavilion Laptop.
+855,Logitech Wireless Mouse,5,positive,"Amazing Logitech Wireless Mouse, great battery life and super smooth performance."
+856,OnePlus Nord Buds,2,negative,Not great. Facing connectivity and battery drain issues on the OnePlus Nord Buds.
+857,Realme Narzo 60,5,positive,Best value for money! The Realme Narzo 60 exceeded my expectations on Flipkart.
+858,Realme Narzo 60,1,negative,Total waste of money. Do not buy this Realme Narzo 60.
+859,boAt Rockerz 450,3,neutral,"Okay experience with the boAt Rockerz 450, delivery took longer than expected."
+860,Dell 24-inch Monitor,1,negative,"Terrible experience, received a defective Dell 24-inch Monitor and return was slow."
+861,boAt Rockerz 450,4,positive,"Solid performance overall from the boAt Rockerz 450, packaging was good too."
+862,Dell 24-inch Monitor,3,neutral,"Okay experience with the Dell 24-inch Monitor, delivery took longer than expected."
+863,Noise ColorFit Watch,4,positive,"Solid performance overall from the Noise ColorFit Watch, packaging was good too."
+864,boAt Rockerz 450,2,negative,Not great. Facing connectivity and battery drain issues on the boAt Rockerz 450.
+865,Samsung Galaxy M14,4,positive,Happy with the Samsung Galaxy M14. Sound and display quality are really nice.
+866,Realme Narzo 60,5,positive,"Amazing Realme Narzo 60, great battery life and super smooth performance."
+867,Samsung Galaxy M14,5,positive,Awesome build quality and fast delivery. Highly recommend this Samsung Galaxy M14.
+868,Dell 24-inch Monitor,1,negative,"Terrible experience, received a defective Dell 24-inch Monitor and return was slow."
+869,Realme Narzo 60,3,neutral,"Decent Realme Narzo 60 for the budget, though battery backup could be better."
+870,Logitech Wireless Mouse,5,positive,Awesome build quality and fast delivery. Highly recommend this Logitech Wireless Mouse.
+871,Dell 24-inch Monitor,4,positive,"Solid performance overall from the Dell 24-inch Monitor, packaging was good too."
+872,Dell 24-inch Monitor,5,positive,Awesome build quality and fast delivery. Highly recommend this Dell 24-inch Monitor.
+873,OnePlus Nord Buds,2,negative,Not great. Facing connectivity and battery drain issues on the OnePlus Nord Buds.
+874,Samsung Galaxy M14,5,positive,"Amazing Samsung Galaxy M14, great battery life and super smooth performance."
+875,Dell 24-inch Monitor,3,neutral,"Okay experience with the Dell 24-inch Monitor, delivery took longer than expected."
+876,boAt Rockerz 450,3,neutral,"Decent boAt Rockerz 450 for the budget, though battery backup could be better."
+877,Noise ColorFit Watch,5,positive,"Amazing Noise ColorFit Watch, great battery life and super smooth performance."
+878,OnePlus Nord Buds,4,positive,Happy with the OnePlus Nord Buds. Sound and display quality are really nice.
+879,Samsung Galaxy M14,5,positive,"Amazing Samsung Galaxy M14, great battery life and super smooth performance."
+880,Dell 24-inch Monitor,4,positive,"Solid performance overall from the Dell 24-inch Monitor, packaging was good too."
+881,TP-Link WiFi Router,4,positive,"Very good TP-Link WiFi Router for the price, minor heating during heavy use."
+882,Samsung Galaxy M14,4,positive,"Very good Samsung Galaxy M14 for the price, minor heating during heavy use."
+883,Noise ColorFit Watch,2,negative,"Disappointed with this Noise ColorFit Watch, quality does not match the description."
+884,OnePlus Nord Buds,4,positive,"Very good OnePlus Nord Buds for the price, minor heating during heavy use."
+885,TP-Link WiFi Router,1,negative,Worst TP-Link WiFi Router ever. Stopped working completely within two days.
+886,TP-Link WiFi Router,5,positive,Best value for money! The TP-Link WiFi Router exceeded my expectations on Flipkart.
+887,boAt Rockerz 450,5,positive,Best value for money! The boAt Rockerz 450 exceeded my expectations on Flipkart.
+888,OnePlus Nord Buds,4,positive,"Very good OnePlus Nord Buds for the price, minor heating during heavy use."
+889,boAt Rockerz 450,4,positive,Happy with the boAt Rockerz 450. Sound and display quality are really nice.
+890,OnePlus Nord Buds,4,positive,"Very good OnePlus Nord Buds for the price, minor heating during heavy use."
+891,Noise ColorFit Watch,5,positive,"Amazing Noise ColorFit Watch, great battery life and super smooth performance."
+892,Logitech Wireless Mouse,4,positive,"Very good Logitech Wireless Mouse for the price, minor heating during heavy use."
+893,Logitech Wireless Mouse,5,positive,Best value for money! The Logitech Wireless Mouse exceeded my expectations on Flipkart.
+894,Realme Narzo 60,1,negative,"Terrible experience, received a defective Realme Narzo 60 and return was slow."
+895,Dell 24-inch Monitor,2,negative,The Dell 24-inch Monitor started lagging after a week of normal usage.
+896,Logitech Wireless Mouse,5,positive,Awesome build quality and fast delivery. Highly recommend this Logitech Wireless Mouse.
+897,boAt Rockerz 450,5,positive,Awesome build quality and fast delivery. Highly recommend this boAt Rockerz 450.
+898,HP Pavilion Laptop,4,positive,"Very good HP Pavilion Laptop for the price, minor heating during heavy use."
+899,Dell 24-inch Monitor,1,negative,"Terrible experience, received a defective Dell 24-inch Monitor and return was slow."
+900,Logitech Wireless Mouse,1,negative,Worst Logitech Wireless Mouse ever. Stopped working completely within two days.
+901,Noise ColorFit Watch,4,positive,Happy with the Noise ColorFit Watch. Sound and display quality are really nice.
+902,Noise ColorFit Watch,5,positive,Awesome build quality and fast delivery. Highly recommend this Noise ColorFit Watch.
+903,HP Pavilion Laptop,4,positive,"Solid performance overall from the HP Pavilion Laptop, packaging was good too."
+904,boAt Rockerz 450,3,neutral,"Okay experience with the boAt Rockerz 450, delivery took longer than expected."
+905,Realme Narzo 60,1,negative,"Terrible experience, received a defective Realme Narzo 60 and return was slow."
+906,HP Pavilion Laptop,4,positive,Happy with the HP Pavilion Laptop. Sound and display quality are really nice.
+907,Samsung Galaxy M14,2,negative,The Samsung Galaxy M14 started lagging after a week of normal usage.
+908,Logitech Wireless Mouse,5,positive,Best value for money! The Logitech Wireless Mouse exceeded my expectations on Flipkart.
+909,HP Pavilion Laptop,5,positive,"Amazing HP Pavilion Laptop, great battery life and super smooth performance."
+910,Dell 24-inch Monitor,2,negative,"Disappointed with this Dell 24-inch Monitor, quality does not match the description."
+911,Logitech Wireless Mouse,1,negative,"Terrible experience, received a defective Logitech Wireless Mouse and return was slow."
+912,Dell 24-inch Monitor,4,positive,"Solid performance overall from the Dell 24-inch Monitor, packaging was good too."
+913,Dell 24-inch Monitor,4,positive,Happy with the Dell 24-inch Monitor. Sound and display quality are really nice.
+914,TP-Link WiFi Router,4,positive,"Very good TP-Link WiFi Router for the price, minor heating during heavy use."
+915,Samsung Galaxy M14,3,neutral,"Okay experience with the Samsung Galaxy M14, delivery took longer than expected."
+916,Noise ColorFit Watch,5,positive,Awesome build quality and fast delivery. Highly recommend this Noise ColorFit Watch.
+917,Realme Narzo 60,4,positive,"Solid performance overall from the Realme Narzo 60, packaging was good too."
+918,Dell 24-inch Monitor,1,negative,"Terrible experience, received a defective Dell 24-inch Monitor and return was slow."
+919,Dell 24-inch Monitor,5,positive,"Amazing Dell 24-inch Monitor, great battery life and super smooth performance."
+920,OnePlus Nord Buds,5,positive,Awesome build quality and fast delivery. Highly recommend this OnePlus Nord Buds.
+921,TP-Link WiFi Router,4,positive,"Solid performance overall from the TP-Link WiFi Router, packaging was good too."
+922,HP Pavilion Laptop,4,positive,Happy with the HP Pavilion Laptop. Sound and display quality are really nice.
+923,Logitech Wireless Mouse,3,neutral,"Okay experience with the Logitech Wireless Mouse, delivery took longer than expected."
+924,TP-Link WiFi Router,5,positive,"Amazing TP-Link WiFi Router, great battery life and super smooth performance."
+925,Logitech Wireless Mouse,5,positive,Best value for money! The Logitech Wireless Mouse exceeded my expectations on Flipkart.
+926,Samsung Galaxy M14,5,positive,Awesome build quality and fast delivery. Highly recommend this Samsung Galaxy M14.
+927,boAt Rockerz 450,5,positive,Best value for money! The boAt Rockerz 450 exceeded my expectations on Flipkart.
+928,Logitech Wireless Mouse,2,negative,Not great. Facing connectivity and battery drain issues on the Logitech Wireless Mouse.
+929,Logitech Wireless Mouse,5,positive,"Amazing Logitech Wireless Mouse, great battery life and super smooth performance."
+930,Logitech Wireless Mouse,3,neutral,"Decent Logitech Wireless Mouse for the budget, though battery backup could be better."
+931,Noise ColorFit Watch,5,positive,"Amazing Noise ColorFit Watch, great battery life and super smooth performance."
+932,Samsung Galaxy M14,5,positive,Best value for money! The Samsung Galaxy M14 exceeded my expectations on Flipkart.
+933,Samsung Galaxy M14,3,neutral,Average Samsung Galaxy M14. Works fine for daily tasks but nothing special.
+934,HP Pavilion Laptop,4,positive,"Solid performance overall from the HP Pavilion Laptop, packaging was good too."
+935,boAt Rockerz 450,5,positive,Best value for money! The boAt Rockerz 450 exceeded my expectations on Flipkart.
+936,Logitech Wireless Mouse,5,positive,Best value for money! The Logitech Wireless Mouse exceeded my expectations on Flipkart.
+937,boAt Rockerz 450,5,positive,Awesome build quality and fast delivery. Highly recommend this boAt Rockerz 450.
+938,Dell 24-inch Monitor,4,positive,"Solid performance overall from the Dell 24-inch Monitor, packaging was good too."
+939,HP Pavilion Laptop,4,positive,Happy with the HP Pavilion Laptop. Sound and display quality are really nice.
+940,Dell 24-inch Monitor,5,positive,"Amazing Dell 24-inch Monitor, great battery life and super smooth performance."
+941,HP Pavilion Laptop,5,positive,Awesome build quality and fast delivery. Highly recommend this HP Pavilion Laptop.
+942,Samsung Galaxy M14,4,positive,"Solid performance overall from the Samsung Galaxy M14, packaging was good too."
+943,boAt Rockerz 450,4,positive,"Very good boAt Rockerz 450 for the price, minor heating during heavy use."
+944,Logitech Wireless Mouse,5,positive,Awesome build quality and fast delivery. Highly recommend this Logitech Wireless Mouse.
+945,Logitech Wireless Mouse,4,positive,"Solid performance overall from the Logitech Wireless Mouse, packaging was good too."
+946,Noise ColorFit Watch,4,positive,"Solid performance overall from the Noise ColorFit Watch, packaging was good too."
+947,Dell 24-inch Monitor,4,positive,Happy with the Dell 24-inch Monitor. Sound and display quality are really nice.
+948,Noise ColorFit Watch,2,negative,Not great. Facing connectivity and battery drain issues on the Noise ColorFit Watch.
+949,boAt Rockerz 450,2,negative,Not great. Facing connectivity and battery drain issues on the boAt Rockerz 450.
+950,OnePlus Nord Buds,1,negative,Total waste of money. Do not buy this OnePlus Nord Buds.
+951,Samsung Galaxy M14,3,neutral,"Decent Samsung Galaxy M14 for the budget, though battery backup could be better."
+952,Samsung Galaxy M14,5,positive,"Amazing Samsung Galaxy M14, great battery life and super smooth performance."
+953,boAt Rockerz 450,4,positive,"Very good boAt Rockerz 450 for the price, minor heating during heavy use."
+954,TP-Link WiFi Router,4,positive,"Solid performance overall from the TP-Link WiFi Router, packaging was good too."
+955,boAt Rockerz 450,4,positive,Happy with the boAt Rockerz 450. Sound and display quality are really nice.
+956,boAt Rockerz 450,4,positive,"Solid performance overall from the boAt Rockerz 450, packaging was good too."
+957,boAt Rockerz 450,4,positive,Happy with the boAt Rockerz 450. Sound and display quality are really nice.
+958,OnePlus Nord Buds,5,positive,Best value for money! The OnePlus Nord Buds exceeded my expectations on Flipkart.
+959,Logitech Wireless Mouse,3,neutral,"Decent Logitech Wireless Mouse for the budget, though battery backup could be better."
+960,Realme Narzo 60,4,positive,"Very good Realme Narzo 60 for the price, minor heating during heavy use."
+961,Dell 24-inch Monitor,1,negative,Total waste of money. Do not buy this Dell 24-inch Monitor.
+962,Logitech Wireless Mouse,4,positive,Happy with the Logitech Wireless Mouse. Sound and display quality are really nice.
+963,Dell 24-inch Monitor,3,neutral,"Decent Dell 24-inch Monitor for the budget, though battery backup could be better."
+964,Logitech Wireless Mouse,5,positive,Awesome build quality and fast delivery. Highly recommend this Logitech Wireless Mouse.
+965,Realme Narzo 60,2,negative,"Disappointed with this Realme Narzo 60, quality does not match the description."
+966,OnePlus Nord Buds,5,positive,"Amazing OnePlus Nord Buds, great battery life and super smooth performance."
+967,TP-Link WiFi Router,5,positive,Best value for money! The TP-Link WiFi Router exceeded my expectations on Flipkart.
+968,Logitech Wireless Mouse,4,positive,"Very good Logitech Wireless Mouse for the price, minor heating during heavy use."
+969,Samsung Galaxy M14,5,positive,Awesome build quality and fast delivery. Highly recommend this Samsung Galaxy M14.
+970,Noise ColorFit Watch,4,positive,"Very good Noise ColorFit Watch for the price, minor heating during heavy use."
+971,Logitech Wireless Mouse,4,positive,Happy with the Logitech Wireless Mouse. Sound and display quality are really nice.
+972,Samsung Galaxy M14,3,neutral,"Okay experience with the Samsung Galaxy M14, delivery took longer than expected."
+973,HP Pavilion Laptop,5,positive,"Amazing HP Pavilion Laptop, great battery life and super smooth performance."
+974,Logitech Wireless Mouse,5,positive,"Amazing Logitech Wireless Mouse, great battery life and super smooth performance."
+975,Logitech Wireless Mouse,2,negative,"Disappointed with this Logitech Wireless Mouse, quality does not match the description."
+976,HP Pavilion Laptop,5,positive,Awesome build quality and fast delivery. Highly recommend this HP Pavilion Laptop.
+977,Noise ColorFit Watch,2,negative,Not great. Facing connectivity and battery drain issues on the Noise ColorFit Watch.
+978,Dell 24-inch Monitor,5,positive,"Amazing Dell 24-inch Monitor, great battery life and super smooth performance."
+979,HP Pavilion Laptop,2,negative,"Disappointed with this HP Pavilion Laptop, quality does not match the description."
+980,Noise ColorFit Watch,4,positive,"Solid performance overall from the Noise ColorFit Watch, packaging was good too."
+981,TP-Link WiFi Router,5,positive,Awesome build quality and fast delivery. Highly recommend this TP-Link WiFi Router.
+982,OnePlus Nord Buds,5,positive,Best value for money! The OnePlus Nord Buds exceeded my expectations on Flipkart.
+983,TP-Link WiFi Router,1,negative,Total waste of money. Do not buy this TP-Link WiFi Router.
+984,Samsung Galaxy M14,5,positive,Best value for money! The Samsung Galaxy M14 exceeded my expectations on Flipkart.
+985,Realme Narzo 60,1,negative,Total waste of money. Do not buy this Realme Narzo 60.
+986,boAt Rockerz 450,3,neutral,Average boAt Rockerz 450. Works fine for daily tasks but nothing special.
+987,HP Pavilion Laptop,5,positive,Best value for money! The HP Pavilion Laptop exceeded my expectations on Flipkart.
+988,HP Pavilion Laptop,3,neutral,"Okay experience with the HP Pavilion Laptop, delivery took longer than expected."
+989,Dell 24-inch Monitor,4,positive,"Solid performance overall from the Dell 24-inch Monitor, packaging was good too."
+990,OnePlus Nord Buds,3,neutral,"Decent OnePlus Nord Buds for the budget, though battery backup could be better."
+991,Logitech Wireless Mouse,5,positive,"Amazing Logitech Wireless Mouse, great battery life and super smooth performance."
+992,Dell 24-inch Monitor,4,positive,Happy with the Dell 24-inch Monitor. Sound and display quality are really nice.
+993,Noise ColorFit Watch,4,positive,Happy with the Noise ColorFit Watch. Sound and display quality are really nice.
+994,Noise ColorFit Watch,4,positive,"Solid performance overall from the Noise ColorFit Watch, packaging was good too."
+995,Samsung Galaxy M14,3,neutral,"Decent Samsung Galaxy M14 for the budget, though battery backup could be better."
+996,Noise ColorFit Watch,2,negative,Not great. Facing connectivity and battery drain issues on the Noise ColorFit Watch.
+997,Dell 24-inch Monitor,5,positive,Best value for money! The Dell 24-inch Monitor exceeded my expectations on Flipkart.
+998,HP Pavilion Laptop,4,positive,Happy with the HP Pavilion Laptop. Sound and display quality are really nice.
+999,OnePlus Nord Buds,5,positive,Awesome build quality and fast delivery. Highly recommend this OnePlus Nord Buds.
+1000,boAt Rockerz 450,4,positive,Happy with the boAt Rockerz 450. Sound and display quality are really nice.
